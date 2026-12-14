@@ -57,7 +57,8 @@ html{scrollbar-color:#46494a #1d1f20;scrollbar-width:thin}::-webkit-scrollbar{wi
 }
 html:has(body.dark-mode){background:#191b1d;min-height:100%;color-scheme:dark}
 body.dark-mode,#app{min-height:100dvh}
-body.dark-mode,#app,.dark-mode .result,.dark-mode .exercise{background-color:#191b1d}
+body.dark-mode,#app{min-height:100dvh}
+body.dark-mode,#app.dark-mode,body.dark-mode #app,.dark-mode .result,.dark-mode .exercise{background-color:#191b1d}
 .result{min-height:100dvh;padding-bottom:max(60px,env(safe-area-inset-bottom))}
 .dark-mode .result{color:#ededeb}
 
