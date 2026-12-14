@@ -55,4 +55,9 @@ html{scrollbar-color:#46494a #1d1f20;scrollbar-width:thin}::-webkit-scrollbar{wi
   .settings-shade{padding-top:max(24px,calc(env(safe-area-inset-top) + 12px));padding-bottom:max(18px,env(safe-area-inset-bottom));}
   .settings-panel,.mode-panel{max-height:calc(92dvh - max(20px,env(safe-area-inset-top)));}
 }
+html:has(body.dark-mode){background:#191b1d;min-height:100%;color-scheme:dark}
+body.dark-mode,#app{min-height:100dvh}
+body.dark-mode,#app,.dark-mode .result,.dark-mode .exercise{background-color:#191b1d}
+.result{min-height:100dvh;padding-bottom:max(60px,env(safe-area-inset-bottom))}
+.dark-mode .result{color:#ededeb}
 
