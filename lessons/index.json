@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "modules": [
+    {"id":"alfabeto","file":"modulo-01-alfabeto.json"},
+    {"id":"primeras-palabras","file":"modulo-02-palabras.json"},
+    {"id":"frases-base","file":"modulo-03-frases.json"},
+    {"id":"vida-cotidiana","file":"modulo-04-cotidiano.json"}
+  ]
+}

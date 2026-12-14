@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Lingua Ruso</string>
+    <string name="title_activity_main">Lingua Ruso</string>
+    <string name="package_name">com.lingua.ruso</string>
+    <string name="custom_url_scheme">com.lingua.ruso</string>
+</resources>

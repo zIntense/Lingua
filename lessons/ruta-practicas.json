@@ -1,0 +1,4276 @@
+{
+  "schemaVersion": 1,
+  "source": "Vocabulario del diccionario local asociado al tema de cada unidad",
+  "units": [
+    {
+      "id": "route:0:0",
+      "title": "Alfabeto 1",
+      "exercises": [
+        {
+          "prompt": "En Alfabeto 1: ¿qué significa мама?",
+          "options": [
+            "mamá",
+            "hola informal",
+            "no",
+            "hola formal"
+          ],
+          "answer": 0,
+          "explanation": "мама significa «mamá». Leer cirílico con letras familiares y palabras como мама, папа, кот, дом."
+        },
+        {
+          "prompt": "En Alfabeto 1: ¿qué significa папа?",
+          "options": [
+            "gracias",
+            "papá",
+            "adiós formal",
+            "chao"
+          ],
+          "answer": 1,
+          "explanation": "папа significa «papá». Leer cirílico con letras familiares y palabras como мама, папа, кот, дом."
+        },
+        {
+          "prompt": "En Alfabeto 1: ¿qué significa дом?",
+          "options": [
+            "buenos días",
+            "casa",
+            "disculpe",
+            "por favor / de nada"
+          ],
+          "answer": 1,
+          "explanation": "дом significa «casa». Leer cirílico con letras familiares y palabras como мама, папа, кот, дом."
+        },
+        {
+          "prompt": "En Alfabeto 1: ¿qué significa мир?",
+          "options": [
+            "yo",
+            "mundo / paz",
+            "buenas noches",
+            "buenas tardes"
+          ],
+          "answer": 1,
+          "explanation": "мир significa «mundo / paz». Leer cirílico con letras familiares y palabras como мама, папа, кот, дом."
+        },
+        {
+          "prompt": "En Alfabeto 1: ¿qué significa да?",
+          "options": [
+            "tú informal",
+            "él",
+            "sí",
+            "usted / ustedes"
+          ],
+          "answer": 2,
+          "explanation": "да significa «sí». Leer cirílico con letras familiares y palabras como мама, папа, кот, дом."
+        }
+      ]
+    },
+    {
+      "id": "route:0:1",
+      "title": "Básico 1",
+      "exercises": [
+        {
+          "prompt": "En Básico 1: ¿qué significa говорить?",
+          "options": [
+            "chao",
+            "hablar",
+            "hola formal",
+            "hola informal"
+          ],
+          "answer": 1,
+          "explanation": "говорить significa «hablar». Pronombres, и (y) y oraciones afirmativas sencillas; presente de быть omitido."
+        },
+        {
+          "prompt": "En Básico 1: ¿qué significa читать?",
+          "options": [
+            "adiós formal",
+            "por favor / de nada",
+            "leer",
+            "gracias"
+          ],
+          "answer": 2,
+          "explanation": "читать significa «leer». Pronombres, и (y) y oraciones afirmativas sencillas; presente de быть omitido."
+        },
+        {
+          "prompt": "En Básico 1: ¿qué significa работать?",
+          "options": [
+            "disculpe",
+            "buenas tardes",
+            "trabajar",
+            "buenos días"
+          ],
+          "answer": 2,
+          "explanation": "работать significa «trabajar». Pronombres, и (y) y oraciones afirmativas sencillas; presente de быть omitido."
+        },
+        {
+          "prompt": "En Básico 1: ¿qué significa учиться?",
+          "options": [
+            "buenas noches",
+            "tú informal",
+            "estudiar",
+            "yo"
+          ],
+          "answer": 2,
+          "explanation": "учиться significa «estudiar». Pronombres, и (y) y oraciones afirmativas sencillas; presente de быть omitido."
+        },
+        {
+          "prompt": "En Básico 1: ¿qué significa да?",
+          "options": [
+            "usted / ustedes",
+            "ella",
+            "sí",
+            "él"
+          ],
+          "answer": 2,
+          "explanation": "да significa «sí». Pronombres, и (y) y oraciones afirmativas sencillas; presente de быть omitido."
+        }
+      ]
+    },
+    {
+      "id": "route:0:2",
+      "title": "Frases 1",
+      "exercises": [
+        {
+          "prompt": "En Frases 1: ¿qué significa привет?",
+          "options": [
+            "adiós formal",
+            "buenos días",
+            "hola informal",
+            "disculpe"
+          ],
+          "answer": 2,
+          "explanation": "привет significa «hola informal». Saludos, disculpas, agradecimientos y despedidas."
+        },
+        {
+          "prompt": "En Frases 1: ¿qué significa здравствуйте?",
+          "options": [
+            "buenas tardes",
+            "yo",
+            "hola formal",
+            "buenas noches"
+          ],
+          "answer": 2,
+          "explanation": "здравствуйте significa «hola formal». Saludos, disculpas, agradecimientos y despedidas."
+        },
+        {
+          "prompt": "En Frases 1: ¿qué significa спасибо?",
+          "options": [
+            "usted / ustedes",
+            "tú informal",
+            "él",
+            "gracias"
+          ],
+          "answer": 3,
+          "explanation": "спасибо significa «gracias». Saludos, disculpas, agradecimientos y despedidas."
+        },
+        {
+          "prompt": "En Frases 1: ¿qué significa пожалуйста?",
+          "options": [
+            "ello",
+            "ella",
+            "nosotros",
+            "por favor / de nada"
+          ],
+          "answer": 3,
+          "explanation": "пожалуйста significa «por favor / de nada». Saludos, disculpas, agradecimientos y despedidas."
+        },
+        {
+          "prompt": "En Frases 1: ¿qué significa пока?",
+          "options": [
+            "mi masculino",
+            "ellos",
+            "mi femenino",
+            "chao"
+          ],
+          "answer": 3,
+          "explanation": "пока significa «chao». Saludos, disculpas, agradecimientos y despedidas."
+        }
+      ]
+    },
+    {
+      "id": "route:0:3",
+      "title": "Básico 2",
+      "exercises": [
+        {
+          "prompt": "En Básico 2: ¿qué significa я?",
+          "options": [
+            "chao",
+            "hola formal",
+            "adiós formal",
+            "yo"
+          ],
+          "answer": 3,
+          "explanation": "я significa «yo». Mi, tu, su; género gramatical y согласование inicial."
+        },
+        {
+          "prompt": "En Básico 2: ¿qué significa ты?",
+          "options": [
+            "por favor / de nada",
+            "gracias",
+            "disculpe",
+            "tú informal"
+          ],
+          "answer": 3,
+          "explanation": "ты significa «tú informal». Mi, tu, su; género gramatical y согласование inicial."
+        },
+        {
+          "prompt": "En Básico 2: ¿qué significa он?",
+          "options": [
+            "él",
+            "buenas tardes",
+            "buenos días",
+            "buenas noches"
+          ],
+          "answer": 0,
+          "explanation": "он significa «él». Mi, tu, su; género gramatical y согласование inicial."
+        },
+        {
+          "prompt": "En Básico 2: ¿qué significa она?",
+          "options": [
+            "ellos",
+            "ella",
+            "ello",
+            "usted / ustedes"
+          ],
+          "answer": 1,
+          "explanation": "она significa «ella». Mi, tu, su; género gramatical y согласование inicial."
+        },
+        {
+          "prompt": "En Básico 2: ¿qué significa мы?",
+          "options": [
+            "mi neutro",
+            "nosotros",
+            "mi femenino",
+            "mi masculino"
+          ],
+          "answer": 1,
+          "explanation": "мы significa «nosotros». Mi, tu, su; género gramatical y согласование inicial."
+        }
+      ]
+    },
+    {
+      "id": "route:0:4",
+      "title": "Frases 2",
+      "exercises": [
+        {
+          "prompt": "En Frases 2: ¿qué significa привет?",
+          "options": [
+            "buenas noches",
+            "hola informal",
+            "buenas tardes",
+            "buenos días"
+          ],
+          "answer": 1,
+          "explanation": "привет significa «hola informal». Preguntar cómo está alguien, decir el nombre y presentarse."
+        },
+        {
+          "prompt": "En Frases 2: ¿qué significa здравствуйте?",
+          "options": [
+            "usted / ustedes",
+            "hola formal",
+            "tú informal",
+            "yo"
+          ],
+          "answer": 1,
+          "explanation": "здравствуйте significa «hola formal». Preguntar cómo está alguien, decir el nombre y presentarse."
+        },
+        {
+          "prompt": "En Frases 2: ¿qué significa спасибо?",
+          "options": [
+            "ello",
+            "gracias",
+            "ella",
+            "él"
+          ],
+          "answer": 1,
+          "explanation": "спасибо significa «gracias». Preguntar cómo está alguien, decir el nombre y presentarse."
+        },
+        {
+          "prompt": "En Frases 2: ¿qué significa пожалуйста?",
+          "options": [
+            "nosotros",
+            "mi masculino",
+            "por favor / de nada",
+            "ellos"
+          ],
+          "answer": 2,
+          "explanation": "пожалуйста significa «por favor / de nada». Preguntar cómo está alguien, decir el nombre y presentarse."
+        },
+        {
+          "prompt": "En Frases 2: ¿qué significa пока?",
+          "options": [
+            "mi femenino",
+            "tu masculino",
+            "chao",
+            "mi neutro"
+          ],
+          "answer": 2,
+          "explanation": "пока significa «chao». Preguntar cómo está alguien, decir el nombre y presentarse."
+        }
+      ]
+    },
+    {
+      "id": "route:0:5",
+      "title": "Plurales",
+      "exercises": [
+        {
+          "prompt": "En Plurales: ¿qué significa люди?",
+          "options": [
+            "buenos días",
+            "buenas noches",
+            "gente",
+            "buenas tardes"
+          ],
+          "answer": 2,
+          "explanation": "люди significa «gente». Plural nominativo y concordancia inicial."
+        },
+        {
+          "prompt": "En Plurales: ¿qué significa да?",
+          "options": [
+            "yo",
+            "usted / ustedes",
+            "sí",
+            "tú informal"
+          ],
+          "answer": 2,
+          "explanation": "да significa «sí». Plural nominativo y concordancia inicial."
+        },
+        {
+          "prompt": "En Plurales: ¿qué significa нет?",
+          "options": [
+            "él",
+            "ello",
+            "no",
+            "ella"
+          ],
+          "answer": 2,
+          "explanation": "нет significa «no». Plural nominativo y concordancia inicial."
+        },
+        {
+          "prompt": "En Plurales: ¿qué significa привет?",
+          "options": [
+            "nosotros",
+            "mi masculino",
+            "hola informal",
+            "ellos"
+          ],
+          "answer": 2,
+          "explanation": "привет significa «hola informal». Plural nominativo y concordancia inicial."
+        },
+        {
+          "prompt": "En Plurales: ¿qué significa здравствуйте?",
+          "options": [
+            "mi neutro",
+            "mi femenino",
+            "tu masculino",
+            "hola formal"
+          ],
+          "answer": 3,
+          "explanation": "здравствуйте significa «hola formal». Plural nominativo y concordancia inicial."
+        }
+      ]
+    },
+    {
+      "id": "route:0:6",
+      "title": "Dónde",
+      "exercises": [
+        {
+          "prompt": "En Dónde: ¿qué significa где?",
+          "options": [
+            "por favor / de nada",
+            "buenos días",
+            "dónde",
+            "disculpe"
+          ],
+          "answer": 2,
+          "explanation": "где significa «dónde». Где y ubicación; prepositivo con в/на en expresiones frecuentes."
+        },
+        {
+          "prompt": "En Dónde: ¿qué significa дом?",
+          "options": [
+            "buenas noches",
+            "buenas tardes",
+            "yo",
+            "casa"
+          ],
+          "answer": 3,
+          "explanation": "дом significa «casa». Где y ubicación; prepositivo con в/на en expresiones frecuentes."
+        },
+        {
+          "prompt": "En Dónde: ¿qué significa город?",
+          "options": [
+            "usted / ustedes",
+            "tú informal",
+            "él",
+            "ciudad"
+          ],
+          "answer": 3,
+          "explanation": "город significa «ciudad». Где y ubicación; prepositivo con в/на en expresiones frecuentes."
+        },
+        {
+          "prompt": "En Dónde: ¿qué significa школа?",
+          "options": [
+            "ello",
+            "ella",
+            "nosotros",
+            "escuela"
+          ],
+          "answer": 3,
+          "explanation": "школа significa «escuela». Где y ubicación; prepositivo con в/на en expresiones frecuentes."
+        },
+        {
+          "prompt": "En Dónde: ¿qué significa да?",
+          "options": [
+            "sí",
+            "mi masculino",
+            "ellos",
+            "mi femenino"
+          ],
+          "answer": 0,
+          "explanation": "да significa «sí». Где y ubicación; prepositivo con в/на en expresiones frecuentes."
+        }
+      ]
+    },
+    {
+      "id": "route:0:7",
+      "title": "Animales 1",
+      "exercises": [
+        {
+          "prompt": "En Animales 1: ¿qué significa собака?",
+          "options": [
+            "buenas tardes",
+            "buenos días",
+            "buenas noches",
+            "perro"
+          ],
+          "answer": 3,
+          "explanation": "собака significa «perro». Animales domésticos y salvajes con descripciones sencillas."
+        },
+        {
+          "prompt": "En Animales 1: ¿qué significa лошадь?",
+          "options": [
+            "caballo",
+            "tú informal",
+            "yo",
+            "usted / ustedes"
+          ],
+          "answer": 0,
+          "explanation": "лошадь significa «caballo». Animales domésticos y salvajes con descripciones sencillas."
+        },
+        {
+          "prompt": "En Animales 1: ¿qué significa птица?",
+          "options": [
+            "ello",
+            "pájaro",
+            "ella",
+            "él"
+          ],
+          "answer": 1,
+          "explanation": "птица significa «pájaro». Animales domésticos y salvajes con descripciones sencillas."
+        },
+        {
+          "prompt": "En Animales 1: ¿qué significa да?",
+          "options": [
+            "mi masculino",
+            "sí",
+            "ellos",
+            "nosotros"
+          ],
+          "answer": 1,
+          "explanation": "да significa «sí». Animales domésticos y salvajes con descripciones sencillas."
+        },
+        {
+          "prompt": "En Animales 1: ¿qué significa нет?",
+          "options": [
+            "tu masculino",
+            "no",
+            "mi neutro",
+            "mi femenino"
+          ],
+          "answer": 1,
+          "explanation": "нет significa «no». Animales domésticos y salvajes con descripciones sencillas."
+        }
+      ]
+    },
+    {
+      "id": "route:0:8",
+      "title": "Genitivo 1",
+      "exercises": [
+        {
+          "prompt": "En Genitivo 1: ¿qué significa нет?",
+          "options": [
+            "yo",
+            "no",
+            "buenas noches",
+            "buenas tardes"
+          ],
+          "answer": 1,
+          "explanation": "нет significa «no». Posesión, нет y expresiones de ausencia."
+        },
+        {
+          "prompt": "En Genitivo 1: ¿qué significa вода?",
+          "options": [
+            "él",
+            "agua",
+            "usted / ustedes",
+            "tú informal"
+          ],
+          "answer": 1,
+          "explanation": "вода significa «agua». Posesión, нет y expresiones de ausencia."
+        },
+        {
+          "prompt": "En Genitivo 1: ¿qué significa молоко?",
+          "options": [
+            "ella",
+            "nosotros",
+            "leche",
+            "ello"
+          ],
+          "answer": 2,
+          "explanation": "молоко significa «leche». Posesión, нет y expresiones de ausencia."
+        },
+        {
+          "prompt": "En Genitivo 1: ¿qué significa хлеб?",
+          "options": [
+            "ellos",
+            "mi femenino",
+            "pan",
+            "mi masculino"
+          ],
+          "answer": 2,
+          "explanation": "хлеб significa «pan». Posesión, нет y expresiones de ausencia."
+        },
+        {
+          "prompt": "En Genitivo 1: ¿qué significa да?",
+          "options": [
+            "mi neutro",
+            "nuestro",
+            "sí",
+            "tu masculino"
+          ],
+          "answer": 2,
+          "explanation": "да significa «sí». Posesión, нет y expresiones de ausencia."
+        }
+      ]
+    },
+    {
+      "id": "route:1:0",
+      "title": "Posesión y genitivo",
+      "exercises": [
+        {
+          "prompt": "En Posesión y genitivo: ¿qué significa нет?",
+          "options": [
+            "buenas noches",
+            "tú informal",
+            "no",
+            "yo"
+          ],
+          "answer": 2,
+          "explanation": "нет significa «no». Posesivos y formas frecuentes del genitivo."
+        },
+        {
+          "prompt": "En Posesión y genitivo: ¿qué significa вода?",
+          "options": [
+            "usted / ustedes",
+            "ella",
+            "agua",
+            "él"
+          ],
+          "answer": 2,
+          "explanation": "вода significa «agua». Posesivos y formas frecuentes del genitivo."
+        },
+        {
+          "prompt": "En Posesión y genitivo: ¿qué significa молоко?",
+          "options": [
+            "ello",
+            "ellos",
+            "leche",
+            "nosotros"
+          ],
+          "answer": 2,
+          "explanation": "молоко significa «leche». Posesivos y formas frecuentes del genitivo."
+        },
+        {
+          "prompt": "En Posesión y genitivo: ¿qué significa хлеб?",
+          "options": [
+            "mi femenino",
+            "mi masculino",
+            "mi neutro",
+            "pan"
+          ],
+          "answer": 3,
+          "explanation": "хлеб significa «pan». Posesivos y formas frecuentes del genitivo."
+        },
+        {
+          "prompt": "En Posesión y genitivo: ¿qué significa да?",
+          "options": [
+            "nuestro",
+            "tu masculino",
+            "quién",
+            "sí"
+          ],
+          "answer": 3,
+          "explanation": "да significa «sí». Posesivos y formas frecuentes del genitivo."
+        }
+      ]
+    },
+    {
+      "id": "route:1:1",
+      "title": "Cantidad",
+      "exercises": [
+        {
+          "prompt": "En Cantidad: ¿qué significa один?",
+          "options": [
+            "usted / ustedes",
+            "tú informal",
+            "él",
+            "uno"
+          ],
+          "answer": 3,
+          "explanation": "один significa «uno». Cantidades y expresiones partitivas frecuentes."
+        },
+        {
+          "prompt": "En Cantidad: ¿qué significa сколько?",
+          "options": [
+            "ello",
+            "ella",
+            "nosotros",
+            "cuánto"
+          ],
+          "answer": 3,
+          "explanation": "сколько significa «cuánto». Cantidades y expresiones partitivas frecuentes."
+        },
+        {
+          "prompt": "En Cantidad: ¿qué significa да?",
+          "options": [
+            "mi masculino",
+            "ellos",
+            "mi femenino",
+            "sí"
+          ],
+          "answer": 3,
+          "explanation": "да significa «sí». Cantidades y expresiones partitivas frecuentes."
+        },
+        {
+          "prompt": "En Cantidad: ¿qué significa нет?",
+          "options": [
+            "no",
+            "tu masculino",
+            "mi neutro",
+            "nuestro"
+          ],
+          "answer": 0,
+          "explanation": "нет significa «no». Cantidades y expresiones partitivas frecuentes."
+        },
+        {
+          "prompt": "En Cantidad: ¿qué significa привет?",
+          "options": [
+            "dónde",
+            "hola informal",
+            "qué",
+            "quién"
+          ],
+          "answer": 1,
+          "explanation": "привет significa «hola informal». Cantidades y expresiones partitivas frecuentes."
+        }
+      ]
+    },
+    {
+      "id": "route:1:2",
+      "title": "Objeto directo",
+      "exercises": [
+        {
+          "prompt": "En Objeto directo: ¿qué significa хлеб?",
+          "options": [
+            "pan",
+            "ella",
+            "él",
+            "ello"
+          ],
+          "answer": 0,
+          "explanation": "хлеб significa «pan». Acusativo con objetos directos y animacidad inicial."
+        },
+        {
+          "prompt": "En Objeto directo: ¿qué significa да?",
+          "options": [
+            "mi masculino",
+            "sí",
+            "ellos",
+            "nosotros"
+          ],
+          "answer": 1,
+          "explanation": "да significa «sí». Acusativo con objetos directos y animacidad inicial."
+        },
+        {
+          "prompt": "En Objeto directo: ¿qué significa нет?",
+          "options": [
+            "tu masculino",
+            "no",
+            "mi neutro",
+            "mi femenino"
+          ],
+          "answer": 1,
+          "explanation": "нет significa «no». Acusativo con objetos directos y animacidad inicial."
+        },
+        {
+          "prompt": "En Objeto directo: ¿qué significa привет?",
+          "options": [
+            "qué",
+            "hola informal",
+            "quién",
+            "nuestro"
+          ],
+          "answer": 1,
+          "explanation": "привет significa «hola informal». Acusativo con objetos directos y animacidad inicial."
+        },
+        {
+          "prompt": "En Objeto directo: ¿qué significa здравствуйте?",
+          "options": [
+            "dónde",
+            "de dónde",
+            "hola formal",
+            "adónde"
+          ],
+          "answer": 2,
+          "explanation": "здравствуйте significa «hola formal». Acusativo con objetos directos y animacidad inicial."
+        }
+      ]
+    },
+    {
+      "id": "route:1:3",
+      "title": "Presente 1",
+      "exercises": [
+        {
+          "prompt": "En Presente 1: ¿qué significa говорить?",
+          "options": [
+            "él",
+            "hablar",
+            "usted / ustedes",
+            "tú informal"
+          ],
+          "answer": 1,
+          "explanation": "говорить significa «hablar». Conjugación de verbos frecuentes; personas y terminaciones."
+        },
+        {
+          "prompt": "En Presente 1: ¿qué significa читать?",
+          "options": [
+            "ella",
+            "nosotros",
+            "leer",
+            "ello"
+          ],
+          "answer": 2,
+          "explanation": "читать significa «leer». Conjugación de verbos frecuentes; personas y terminaciones."
+        },
+        {
+          "prompt": "En Presente 1: ¿qué significa работать?",
+          "options": [
+            "ellos",
+            "mi femenino",
+            "trabajar",
+            "mi masculino"
+          ],
+          "answer": 2,
+          "explanation": "работать significa «trabajar». Conjugación de verbos frecuentes; personas y terminaciones."
+        },
+        {
+          "prompt": "En Presente 1: ¿qué significa учиться?",
+          "options": [
+            "mi neutro",
+            "nuestro",
+            "estudiar",
+            "tu masculino"
+          ],
+          "answer": 2,
+          "explanation": "учиться significa «estudiar». Conjugación de verbos frecuentes; personas y terminaciones."
+        },
+        {
+          "prompt": "En Presente 1: ¿qué significa да?",
+          "options": [
+            "quién",
+            "dónde",
+            "sí",
+            "qué"
+          ],
+          "answer": 2,
+          "explanation": "да significa «sí». Conjugación de verbos frecuentes; personas y terminaciones."
+        }
+      ]
+    },
+    {
+      "id": "route:1:4",
+      "title": "Infinitivo",
+      "exercises": [
+        {
+          "prompt": "En Infinitivo: ¿qué significa хотеть?",
+          "options": [
+            "ella",
+            "nosotros",
+            "querer",
+            "ello"
+          ],
+          "answer": 2,
+          "explanation": "хотеть significa «querer». Infinitivo con хотеть, мочь y конструкции sencillas."
+        },
+        {
+          "prompt": "En Infinitivo: ¿qué significa говорить?",
+          "options": [
+            "ellos",
+            "mi femenino",
+            "hablar",
+            "mi masculino"
+          ],
+          "answer": 2,
+          "explanation": "говорить significa «hablar». Infinitivo con хотеть, мочь y конструкции sencillas."
+        },
+        {
+          "prompt": "En Infinitivo: ¿qué significa да?",
+          "options": [
+            "tu masculino",
+            "mi neutro",
+            "nuestro",
+            "sí"
+          ],
+          "answer": 3,
+          "explanation": "да significa «sí». Infinitivo con хотеть, мочь y конструкции sencillas."
+        },
+        {
+          "prompt": "En Infinitivo: ¿qué significa нет?",
+          "options": [
+            "qué",
+            "quién",
+            "dónde",
+            "no"
+          ],
+          "answer": 3,
+          "explanation": "нет significa «no». Infinitivo con хотеть, мочь y конструкции sencillas."
+        },
+        {
+          "prompt": "En Infinitivo: ¿qué significa привет?",
+          "options": [
+            "de dónde",
+            "adónde",
+            "cuándo",
+            "hola informal"
+          ],
+          "answer": 3,
+          "explanation": "привет significa «hola informal». Infinitivo con хотеть, мочь y конструкции sencillas."
+        }
+      ]
+    },
+    {
+      "id": "route:1:5",
+      "title": "Comida",
+      "exercises": [
+        {
+          "prompt": "En Comida: ¿qué significa один?",
+          "options": [
+            "nosotros",
+            "ello",
+            "ellos",
+            "uno"
+          ],
+          "answer": 3,
+          "explanation": "один significa «uno». Alimentos, pedidos, cantidades y recetas simples."
+        },
+        {
+          "prompt": "En Comida: ¿qué significa сколько?",
+          "options": [
+            "mi femenino",
+            "mi masculino",
+            "mi neutro",
+            "cuánto"
+          ],
+          "answer": 3,
+          "explanation": "сколько significa «cuánto». Alimentos, pedidos, cantidades y recetas simples."
+        },
+        {
+          "prompt": "En Comida: ¿qué significa да?",
+          "options": [
+            "sí",
+            "nuestro",
+            "tu masculino",
+            "quién"
+          ],
+          "answer": 0,
+          "explanation": "да significa «sí». Alimentos, pedidos, cantidades y recetas simples."
+        },
+        {
+          "prompt": "En Comida: ¿qué significa нет?",
+          "options": [
+            "adónde",
+            "no",
+            "dónde",
+            "qué"
+          ],
+          "answer": 1,
+          "explanation": "нет significa «no». Alimentos, pedidos, cantidades y recetas simples."
+        },
+        {
+          "prompt": "En Comida: ¿qué significa привет?",
+          "options": [
+            "por qué",
+            "hola informal",
+            "cuándo",
+            "de dónde"
+          ],
+          "answer": 1,
+          "explanation": "привет significa «hola informal». Alimentos, pedidos, cantidades y recetas simples."
+        }
+      ]
+    },
+    {
+      "id": "route:1:6",
+      "title": "Adjetivo 1",
+      "exercises": [
+        {
+          "prompt": "En Adjetivo 1: ¿qué significa хороший?",
+          "options": [
+            "nosotros",
+            "bueno",
+            "ello",
+            "ella"
+          ],
+          "answer": 1,
+          "explanation": "хороший significa «bueno». Aspecto y carácter; concordancia básica."
+        },
+        {
+          "prompt": "En Adjetivo 1: ¿qué significa большой?",
+          "options": [
+            "mi femenino",
+            "grande",
+            "mi masculino",
+            "ellos"
+          ],
+          "answer": 1,
+          "explanation": "большой significa «grande». Aspecto y carácter; concordancia básica."
+        },
+        {
+          "prompt": "En Adjetivo 1: ¿qué significa маленький?",
+          "options": [
+            "nuestro",
+            "pequeño",
+            "tu masculino",
+            "mi neutro"
+          ],
+          "answer": 1,
+          "explanation": "маленький significa «pequeño». Aspecto y carácter; concordancia básica."
+        },
+        {
+          "prompt": "En Adjetivo 1: ¿qué significa новый?",
+          "options": [
+            "quién",
+            "dónde",
+            "nuevo",
+            "qué"
+          ],
+          "answer": 2,
+          "explanation": "новый significa «nuevo». Aspecto y carácter; concordancia básica."
+        },
+        {
+          "prompt": "En Adjetivo 1: ¿qué significa да?",
+          "options": [
+            "adónde",
+            "cuándo",
+            "sí",
+            "de dónde"
+          ],
+          "answer": 2,
+          "explanation": "да significa «sí». Aspecto y carácter; concordancia básica."
+        }
+      ]
+    },
+    {
+      "id": "route:1:7",
+      "title": "Conjunción",
+      "exercises": [
+        {
+          "prompt": "En Conjunción: ¿qué significa потому?",
+          "options": [
+            "mi masculino",
+            "mi neutro",
+            "forma flexionada de «después» (потом)",
+            "mi femenino"
+          ],
+          "answer": 2,
+          "explanation": "потому significa «forma flexionada de «después» (потом)». и, а, но, потому что en oraciones breves."
+        },
+        {
+          "prompt": "En Conjunción: ¿qué significa да?",
+          "options": [
+            "tu masculino",
+            "quién",
+            "sí",
+            "nuestro"
+          ],
+          "answer": 2,
+          "explanation": "да significa «sí». и, а, но, потому что en oraciones breves."
+        },
+        {
+          "prompt": "En Conjunción: ¿qué significa нет?",
+          "options": [
+            "qué",
+            "adónde",
+            "no",
+            "dónde"
+          ],
+          "answer": 2,
+          "explanation": "нет significa «no». и, а, но, потому что en oraciones breves."
+        },
+        {
+          "prompt": "En Conjunción: ¿qué significa привет?",
+          "options": [
+            "de dónde",
+            "por qué",
+            "hola informal",
+            "cuándo"
+          ],
+          "answer": 2,
+          "explanation": "привет significa «hola informal». и, а, но, потому что en oraciones breves."
+        },
+        {
+          "prompt": "En Conjunción: ¿qué significa здравствуйте?",
+          "options": [
+            "cuánto",
+            "cómo",
+            "cuál masculino",
+            "hola formal"
+          ],
+          "answer": 3,
+          "explanation": "здравствуйте significa «hola formal». и, а, но, потому что en oraciones breves."
+        }
+      ]
+    },
+    {
+      "id": "route:1:8",
+      "title": "Hay",
+      "exercises": [
+        {
+          "prompt": "En Hay: ¿qué significa есть?",
+          "options": [
+            "ellos",
+            "mi femenino",
+            "comer / haber",
+            "mi masculino"
+          ],
+          "answer": 2,
+          "explanation": "есть significa «comer / haber». Есть/нет y existencia en lugares."
+        },
+        {
+          "prompt": "En Hay: ¿qué significa нет?",
+          "options": [
+            "tu masculino",
+            "mi neutro",
+            "nuestro",
+            "no"
+          ],
+          "answer": 3,
+          "explanation": "нет significa «no». Есть/нет y existencia en lugares."
+        },
+        {
+          "prompt": "En Hay: ¿qué significa магазин?",
+          "options": [
+            "qué",
+            "quién",
+            "dónde",
+            "tienda"
+          ],
+          "answer": 3,
+          "explanation": "магазин significa «tienda». Есть/нет y existencia en lugares."
+        },
+        {
+          "prompt": "En Hay: ¿qué significa дом?",
+          "options": [
+            "de dónde",
+            "adónde",
+            "cuándo",
+            "casa"
+          ],
+          "answer": 3,
+          "explanation": "дом significa «casa». Есть/нет y existencia en lugares."
+        },
+        {
+          "prompt": "En Hay: ¿qué significa да?",
+          "options": [
+            "sí",
+            "cómo",
+            "por qué",
+            "cuánto"
+          ],
+          "answer": 0,
+          "explanation": "да significa «sí». Есть/нет y existencia en lugares."
+        }
+      ]
+    },
+    {
+      "id": "route:1:9",
+      "title": "Preguntas",
+      "exercises": [
+        {
+          "prompt": "En Preguntas: ¿qué significa что?",
+          "options": [
+            "ellos",
+            "nosotros",
+            "mi masculino",
+            "qué"
+          ],
+          "answer": 3,
+          "explanation": "что significa «qué». Preguntas sí/no y palabras interrogativas."
+        },
+        {
+          "prompt": "En Preguntas: ¿qué significa кто?",
+          "options": [
+            "quién",
+            "mi neutro",
+            "mi femenino",
+            "tu masculino"
+          ],
+          "answer": 0,
+          "explanation": "кто significa «quién». Preguntas sí/no y palabras interrogativas."
+        },
+        {
+          "prompt": "En Preguntas: ¿qué significa где?",
+          "options": [
+            "de dónde",
+            "dónde",
+            "adónde",
+            "nuestro"
+          ],
+          "answer": 1,
+          "explanation": "где significa «dónde». Preguntas sí/no y palabras interrogativas."
+        },
+        {
+          "prompt": "En Preguntas: ¿qué significa когда?",
+          "options": [
+            "cuál masculino",
+            "cuándo",
+            "cuánto",
+            "por qué"
+          ],
+          "answer": 1,
+          "explanation": "когда significa «cuándo». Preguntas sí/no y palabras interrogativas."
+        },
+        {
+          "prompt": "En Preguntas: ¿qué significa как?",
+          "options": [
+            "papá",
+            "cómo",
+            "mamá",
+            "cuál / que"
+          ],
+          "answer": 1,
+          "explanation": "как significa «cómo». Preguntas sí/no y palabras interrogativas."
+        }
+      ]
+    },
+    {
+      "id": "route:1:10",
+      "title": "Gente 1",
+      "exercises": [
+        {
+          "prompt": "En Gente 1: ¿qué significa привет?",
+          "options": [
+            "qué",
+            "hola informal",
+            "quién",
+            "nuestro"
+          ],
+          "answer": 1,
+          "explanation": "привет significa «hola informal». Profesiones, nacionalidad y frases de presentación."
+        },
+        {
+          "prompt": "En Gente 1: ¿qué significa здравствуйте?",
+          "options": [
+            "de dónde",
+            "hola formal",
+            "adónde",
+            "dónde"
+          ],
+          "answer": 1,
+          "explanation": "здравствуйте significa «hola formal». Profesiones, nacionalidad y frases de presentación."
+        },
+        {
+          "prompt": "En Gente 1: ¿qué significa спасибо?",
+          "options": [
+            "cuándo",
+            "cómo",
+            "gracias",
+            "por qué"
+          ],
+          "answer": 2,
+          "explanation": "спасибо significa «gracias». Profesiones, nacionalidad y frases de presentación."
+        },
+        {
+          "prompt": "En Gente 1: ¿qué significa пожалуйста?",
+          "options": [
+            "cuánto",
+            "cuál / que",
+            "por favor / de nada",
+            "cuál masculino"
+          ],
+          "answer": 2,
+          "explanation": "пожалуйста significa «por favor / de nada». Profesiones, nacionalidad y frases de presentación."
+        },
+        {
+          "prompt": "En Gente 1: ¿qué significa пока?",
+          "options": [
+            "mamá",
+            "familia",
+            "chao",
+            "papá"
+          ],
+          "answer": 2,
+          "explanation": "пока significa «chao». Profesiones, nacionalidad y frases de presentación."
+        }
+      ]
+    },
+    {
+      "id": "route:1:11",
+      "title": "Alrededor",
+      "exercises": [
+        {
+          "prompt": "En Alrededor: ¿qué significa улица?",
+          "options": [
+            "mi femenino",
+            "tu masculino",
+            "calle",
+            "mi neutro"
+          ],
+          "answer": 2,
+          "explanation": "улица significa «calle». Lugares, direcciones y orientación urbana."
+        },
+        {
+          "prompt": "En Alrededor: ¿qué significa город?",
+          "options": [
+            "nuestro",
+            "qué",
+            "ciudad",
+            "quién"
+          ],
+          "answer": 2,
+          "explanation": "город significa «ciudad». Lugares, direcciones y orientación urbana."
+        },
+        {
+          "prompt": "En Alrededor: ¿qué significa метро?",
+          "options": [
+            "dónde",
+            "de dónde",
+            "metro",
+            "adónde"
+          ],
+          "answer": 2,
+          "explanation": "метро significa «metro». Lugares, direcciones y orientación urbana."
+        },
+        {
+          "prompt": "En Alrededor: ¿qué significa магазин?",
+          "options": [
+            "por qué",
+            "cuándo",
+            "cómo",
+            "tienda"
+          ],
+          "answer": 3,
+          "explanation": "магазин significa «tienda». Lugares, direcciones y orientación urbana."
+        },
+        {
+          "prompt": "En Alrededor: ¿qué significa да?",
+          "options": [
+            "cuál masculino",
+            "cuánto",
+            "cuál / que",
+            "sí"
+          ],
+          "answer": 3,
+          "explanation": "да significa «sí». Lugares, direcciones y orientación urbana."
+        }
+      ]
+    },
+    {
+      "id": "route:1:12",
+      "title": "Preposiciones 1",
+      "exercises": [
+        {
+          "prompt": "En Preposiciones 1: ¿qué significa дом?",
+          "options": [
+            "tu masculino",
+            "mi neutro",
+            "nuestro",
+            "casa"
+          ],
+          "answer": 3,
+          "explanation": "дом significa «casa». Ubicación frente a destino con в/на y casos frecuentes."
+        },
+        {
+          "prompt": "En Preposiciones 1: ¿qué significa город?",
+          "options": [
+            "qué",
+            "quién",
+            "dónde",
+            "ciudad"
+          ],
+          "answer": 3,
+          "explanation": "город significa «ciudad». Ubicación frente a destino con в/на y casos frecuentes."
+        },
+        {
+          "prompt": "En Preposiciones 1: ¿qué significa человек?",
+          "options": [
+            "de dónde",
+            "adónde",
+            "cuándo",
+            "persona"
+          ],
+          "answer": 3,
+          "explanation": "человек significa «persona». Ubicación frente a destino con в/на y casos frecuentes."
+        },
+        {
+          "prompt": "En Preposiciones 1: ¿qué significa вода?",
+          "options": [
+            "agua",
+            "cómo",
+            "por qué",
+            "cuánto"
+          ],
+          "answer": 0,
+          "explanation": "вода significa «agua». Ubicación frente a destino con в/на y casos frecuentes."
+        },
+        {
+          "prompt": "En Preposiciones 1: ¿qué significa да?",
+          "options": [
+            "mamá",
+            "sí",
+            "cuál / que",
+            "cuál masculino"
+          ],
+          "answer": 1,
+          "explanation": "да significa «sí». Ubicación frente a destino con в/на y casos frecuentes."
+        }
+      ]
+    },
+    {
+      "id": "route:1:13",
+      "title": "Presente 2",
+      "exercises": [
+        {
+          "prompt": "En Presente 2: ¿qué significa говорить?",
+          "options": [
+            "hablar",
+            "nuestro",
+            "tu masculino",
+            "quién"
+          ],
+          "answer": 0,
+          "explanation": "говорить significa «hablar». Más verbos, patrones de conjugación y negación."
+        },
+        {
+          "prompt": "En Presente 2: ¿qué significa читать?",
+          "options": [
+            "adónde",
+            "leer",
+            "dónde",
+            "qué"
+          ],
+          "answer": 1,
+          "explanation": "читать significa «leer». Más verbos, patrones de conjugación y negación."
+        },
+        {
+          "prompt": "En Presente 2: ¿qué significa работать?",
+          "options": [
+            "por qué",
+            "trabajar",
+            "cuándo",
+            "de dónde"
+          ],
+          "answer": 1,
+          "explanation": "работать significa «trabajar». Más verbos, patrones de conjugación y negación."
+        },
+        {
+          "prompt": "En Presente 2: ¿qué significa учиться?",
+          "options": [
+            "cuál masculino",
+            "estudiar",
+            "cuánto",
+            "cómo"
+          ],
+          "answer": 1,
+          "explanation": "учиться significa «estudiar». Más verbos, patrones de conjugación y negación."
+        },
+        {
+          "prompt": "En Presente 2: ¿qué significa да?",
+          "options": [
+            "cuál / que",
+            "papá",
+            "sí",
+            "mamá"
+          ],
+          "answer": 2,
+          "explanation": "да significa «sí». Más verbos, patrones de conjugación y negación."
+        }
+      ]
+    },
+    {
+      "id": "route:1:14",
+      "title": "Horas y números",
+      "exercises": [
+        {
+          "prompt": "En Horas y números: ¿qué significa час?",
+          "options": [
+            "qué",
+            "hora",
+            "quién",
+            "nuestro"
+          ],
+          "answer": 1,
+          "explanation": "час significa «hora». Números 1–20, hora y expresiones temporales esenciales."
+        },
+        {
+          "prompt": "En Horas y números: ¿qué significa сегодня?",
+          "options": [
+            "dónde",
+            "de dónde",
+            "hoy",
+            "adónde"
+          ],
+          "answer": 2,
+          "explanation": "сегодня significa «hoy». Números 1–20, hora y expresiones temporales esenciales."
+        },
+        {
+          "prompt": "En Horas y números: ¿qué significa завтра?",
+          "options": [
+            "cuándo",
+            "cómo",
+            "mañana",
+            "por qué"
+          ],
+          "answer": 2,
+          "explanation": "завтра significa «mañana». Números 1–20, hora y expresiones temporales esenciales."
+        },
+        {
+          "prompt": "En Horas y números: ¿qué significa утро?",
+          "options": [
+            "cuánto",
+            "cuál / que",
+            "mañana",
+            "cuál masculino"
+          ],
+          "answer": 2,
+          "explanation": "утро significa «mañana». Números 1–20, hora y expresiones temporales esenciales."
+        },
+        {
+          "prompt": "En Horas y números: ¿qué significa да?",
+          "options": [
+            "mamá",
+            "familia",
+            "sí",
+            "papá"
+          ],
+          "answer": 2,
+          "explanation": "да significa «sí». Números 1–20, hora y expresiones temporales esenciales."
+        }
+      ]
+    },
+    {
+      "id": "route:1:15",
+      "title": "Familia",
+      "exercises": [
+        {
+          "prompt": "En Familia: ¿qué significa мой?",
+          "options": [
+            "de dónde",
+            "por qué",
+            "mi masculino",
+            "cuándo"
+          ],
+          "answer": 2,
+          "explanation": "мой significa «mi masculino». Familia, parentesco y posesión."
+        },
+        {
+          "prompt": "En Familia: ¿qué significa моя?",
+          "options": [
+            "cómo",
+            "cuál masculino",
+            "mi femenino",
+            "cuánto"
+          ],
+          "answer": 2,
+          "explanation": "моя significa «mi femenino». Familia, parentesco y posesión."
+        },
+        {
+          "prompt": "En Familia: ¿qué significa наш?",
+          "options": [
+            "mamá",
+            "cuál / que",
+            "papá",
+            "nuestro"
+          ],
+          "answer": 3,
+          "explanation": "наш significa «nuestro». Familia, parentesco y posesión."
+        },
+        {
+          "prompt": "En Familia: ¿qué significa твой?",
+          "options": [
+            "padres",
+            "familia",
+            "hermano",
+            "tu masculino"
+          ],
+          "answer": 3,
+          "explanation": "твой significa «tu masculino». Familia, parentesco y posesión."
+        },
+        {
+          "prompt": "En Familia: ¿qué significa да?",
+          "options": [
+            "hijo",
+            "hermana",
+            "hija",
+            "sí"
+          ],
+          "answer": 3,
+          "explanation": "да significa «sí». Familia, parentesco y posesión."
+        }
+      ]
+    },
+    {
+      "id": "route:1:16",
+      "title": "Gente 2",
+      "exercises": [
+        {
+          "prompt": "En Gente 2: ¿qué significa человек?",
+          "options": [
+            "dónde",
+            "qué",
+            "adónde",
+            "persona"
+          ],
+          "answer": 3,
+          "explanation": "человек significa «persona». Relaciones y descripción de personas."
+        },
+        {
+          "prompt": "En Gente 2: ¿qué significa друг?",
+          "options": [
+            "cuándo",
+            "de dónde",
+            "por qué",
+            "amigo"
+          ],
+          "answer": 3,
+          "explanation": "друг significa «amigo». Relaciones y descripción de personas."
+        },
+        {
+          "prompt": "En Gente 2: ¿qué significa семья?",
+          "options": [
+            "familia",
+            "cuánto",
+            "cómo",
+            "cuál masculino"
+          ],
+          "answer": 0,
+          "explanation": "семья significa «familia». Relaciones y descripción de personas."
+        },
+        {
+          "prompt": "En Gente 2: ¿qué significa студент?",
+          "options": [
+            "papá",
+            "estudiante",
+            "mamá",
+            "cuál / que"
+          ],
+          "answer": 1,
+          "explanation": "студент significa «estudiante». Relaciones y descripción de personas."
+        },
+        {
+          "prompt": "En Gente 2: ¿qué significa да?",
+          "options": [
+            "hermana",
+            "sí",
+            "hermano",
+            "padres"
+          ],
+          "answer": 1,
+          "explanation": "да significa «sí». Relaciones y descripción de personas."
+        }
+      ]
+    },
+    {
+      "id": "route:1:17",
+      "title": "Naturaleza",
+      "exercises": [
+        {
+          "prompt": "En Naturaleza: ¿qué significa вода?",
+          "options": [
+            "de dónde",
+            "agua",
+            "adónde",
+            "dónde"
+          ],
+          "answer": 1,
+          "explanation": "вода significa «agua». Clima, estaciones y paisaje."
+        },
+        {
+          "prompt": "En Naturaleza: ¿qué significa снег?",
+          "options": [
+            "cómo",
+            "nieve",
+            "por qué",
+            "cuándo"
+          ],
+          "answer": 1,
+          "explanation": "снег significa «nieve». Clima, estaciones y paisaje."
+        },
+        {
+          "prompt": "En Naturaleza: ¿qué significa дождь?",
+          "options": [
+            "cuál / que",
+            "lluvia",
+            "cuál masculino",
+            "cuánto"
+          ],
+          "answer": 1,
+          "explanation": "дождь significa «lluvia». Clima, estaciones y paisaje."
+        },
+        {
+          "prompt": "En Naturaleza: ¿qué significa солнце?",
+          "options": [
+            "mamá",
+            "familia",
+            "sol",
+            "papá"
+          ],
+          "answer": 2,
+          "explanation": "солнце significa «sol». Clima, estaciones y paisaje."
+        },
+        {
+          "prompt": "En Naturaleza: ¿qué significa да?",
+          "options": [
+            "padres",
+            "hermana",
+            "sí",
+            "hermano"
+          ],
+          "answer": 2,
+          "explanation": "да significa «sí». Clima, estaciones y paisaje."
+        }
+      ]
+    },
+    {
+      "id": "route:1:18",
+      "title": "Deportes",
+      "exercises": [
+        {
+          "prompt": "En Deportes: ¿qué significa играть?",
+          "options": [
+            "por qué",
+            "cuánto",
+            "jugar",
+            "cómo"
+          ],
+          "answer": 2,
+          "explanation": "играть significa «jugar». Deportes, habilidades y actividades."
+        },
+        {
+          "prompt": "En Deportes: ¿qué significa да?",
+          "options": [
+            "cuál masculino",
+            "mamá",
+            "sí",
+            "cuál / que"
+          ],
+          "answer": 2,
+          "explanation": "да significa «sí». Deportes, habilidades y actividades."
+        },
+        {
+          "prompt": "En Deportes: ¿qué significa нет?",
+          "options": [
+            "papá",
+            "padres",
+            "no",
+            "familia"
+          ],
+          "answer": 2,
+          "explanation": "нет significa «no». Deportes, habilidades y actividades."
+        },
+        {
+          "prompt": "En Deportes: ¿qué significa привет?",
+          "options": [
+            "hermano",
+            "hijo",
+            "hola informal",
+            "hermana"
+          ],
+          "answer": 2,
+          "explanation": "привет significa «hola informal». Deportes, habilidades y actividades."
+        },
+        {
+          "prompt": "En Deportes: ¿qué significa здравствуйте?",
+          "options": [
+            "amigo",
+            "hija",
+            "amiga",
+            "hola formal"
+          ],
+          "answer": 3,
+          "explanation": "здравствуйте significa «hola formal». Deportes, habilidades y actividades."
+        }
+      ]
+    },
+    {
+      "id": "route:1:19",
+      "title": "Adjetivo 2",
+      "exercises": [
+        {
+          "prompt": "En Adjetivo 2: ¿qué significa хороший?",
+          "options": [
+            "de dónde",
+            "por qué",
+            "bueno",
+            "cuándo"
+          ],
+          "answer": 2,
+          "explanation": "хороший significa «bueno». Concordancia de adjetivos en género, número y caso inicial."
+        },
+        {
+          "prompt": "En Adjetivo 2: ¿qué significa большой?",
+          "options": [
+            "cuánto",
+            "cómo",
+            "cuál masculino",
+            "grande"
+          ],
+          "answer": 3,
+          "explanation": "большой significa «grande». Concordancia de adjetivos en género, número y caso inicial."
+        },
+        {
+          "prompt": "En Adjetivo 2: ¿qué significa маленький?",
+          "options": [
+            "mamá",
+            "cuál / que",
+            "papá",
+            "pequeño"
+          ],
+          "answer": 3,
+          "explanation": "маленький significa «pequeño». Concordancia de adjetivos en género, número y caso inicial."
+        },
+        {
+          "prompt": "En Adjetivo 2: ¿qué significa новый?",
+          "options": [
+            "padres",
+            "familia",
+            "hermano",
+            "nuevo"
+          ],
+          "answer": 3,
+          "explanation": "новый significa «nuevo». Concordancia de adjetivos en género, número y caso inicial."
+        },
+        {
+          "prompt": "En Adjetivo 2: ¿qué significa да?",
+          "options": [
+            "sí",
+            "hijo",
+            "hermana",
+            "hija"
+          ],
+          "answer": 0,
+          "explanation": "да significa «sí». Concordancia de adjetivos en género, número y caso inicial."
+        }
+      ]
+    },
+    {
+      "id": "route:1:20",
+      "title": "Pasado",
+      "exercises": [
+        {
+          "prompt": "En Pasado: ¿qué significa хотеть?",
+          "options": [
+            "cuánto",
+            "cómo",
+            "cuál masculino",
+            "querer"
+          ],
+          "answer": 3,
+          "explanation": "хотеть significa «querer». Pasado por género y número; сочетание con infinitivo."
+        },
+        {
+          "prompt": "En Pasado: ¿qué significa говорить?",
+          "options": [
+            "hablar",
+            "mamá",
+            "cuál / que",
+            "papá"
+          ],
+          "answer": 0,
+          "explanation": "говорить significa «hablar». Pasado por género y número; сочетание con infinitivo."
+        },
+        {
+          "prompt": "En Pasado: ¿qué significa да?",
+          "options": [
+            "hermano",
+            "sí",
+            "padres",
+            "familia"
+          ],
+          "answer": 1,
+          "explanation": "да significa «sí». Pasado por género y número; сочетание con infinitivo."
+        },
+        {
+          "prompt": "En Pasado: ¿qué significa нет?",
+          "options": [
+            "hija",
+            "no",
+            "hijo",
+            "hermana"
+          ],
+          "answer": 1,
+          "explanation": "нет significa «no». Pasado por género y número; сочетание con infinitivo."
+        },
+        {
+          "prompt": "En Pasado: ¿qué significa привет?",
+          "options": [
+            "persona",
+            "hola informal",
+            "amiga",
+            "amigo"
+          ],
+          "answer": 1,
+          "explanation": "привет significa «hola informal». Pasado por género y número; сочетание con infinitivo."
+        }
+      ]
+    },
+    {
+      "id": "route:1:21",
+      "title": "De compras",
+      "exercises": [
+        {
+          "prompt": "En De compras: ¿qué significa один?",
+          "options": [
+            "mamá",
+            "uno",
+            "cuál / que",
+            "cuál masculino"
+          ],
+          "answer": 1,
+          "explanation": "один significa «uno». Tiendas, precios, cantidades y pagos."
+        },
+        {
+          "prompt": "En De compras: ¿qué significa сколько?",
+          "options": [
+            "padres",
+            "cuánto",
+            "familia",
+            "papá"
+          ],
+          "answer": 1,
+          "explanation": "сколько significa «cuánto». Tiendas, precios, cantidades y pagos."
+        },
+        {
+          "prompt": "En De compras: ¿qué significa да?",
+          "options": [
+            "hermano",
+            "hijo",
+            "sí",
+            "hermana"
+          ],
+          "answer": 2,
+          "explanation": "да significa «sí». Tiendas, precios, cantidades y pagos."
+        },
+        {
+          "prompt": "En De compras: ¿qué significa нет?",
+          "options": [
+            "hija",
+            "amiga",
+            "no",
+            "amigo"
+          ],
+          "answer": 2,
+          "explanation": "нет significa «no». Tiendas, precios, cantidades y pagos."
+        },
+        {
+          "prompt": "En De compras: ¿qué significa привет?",
+          "options": [
+            "persona",
+            "niño/a",
+            "hola informal",
+            "gente"
+          ],
+          "answer": 2,
+          "explanation": "привет significa «hola informal». Tiendas, precios, cantidades y pagos."
+        }
+      ]
+    },
+    {
+      "id": "route:1:22",
+      "title": "Dativo",
+      "exercises": [
+        {
+          "prompt": "En Dativo: ¿qué significa да?",
+          "options": [
+            "mamá",
+            "familia",
+            "sí",
+            "papá"
+          ],
+          "answer": 2,
+          "explanation": "да significa «sí». Destinatario, кому и возраст: мне пять лет."
+        },
+        {
+          "prompt": "En Dativo: ¿qué significa нет?",
+          "options": [
+            "padres",
+            "hermana",
+            "no",
+            "hermano"
+          ],
+          "answer": 2,
+          "explanation": "нет significa «no». Destinatario, кому и возраст: мне пять лет."
+        },
+        {
+          "prompt": "En Dativo: ¿qué significa привет?",
+          "options": [
+            "hijo",
+            "amigo",
+            "hola informal",
+            "hija"
+          ],
+          "answer": 2,
+          "explanation": "привет significa «hola informal». Destinatario, кому и возраст: мне пять лет."
+        },
+        {
+          "prompt": "En Dativo: ¿qué significa здравствуйте?",
+          "options": [
+            "persona",
+            "amiga",
+            "gente",
+            "hola formal"
+          ],
+          "answer": 3,
+          "explanation": "здравствуйте significa «hola formal». Destinatario, кому и возраст: мне пять лет."
+        },
+        {
+          "prompt": "En Dativo: ¿qué significa пока?",
+          "options": [
+            "hombre",
+            "niño/a",
+            "mujer",
+            "chao"
+          ],
+          "answer": 3,
+          "explanation": "пока significa «chao». Destinatario, кому и возраст: мне пять лет."
+        }
+      ]
+    },
+    {
+      "id": "route:1:23",
+      "title": "Conversación",
+      "exercises": [
+        {
+          "prompt": "En Conversación: ¿qué significa думать?",
+          "options": [
+            "cuál / que",
+            "cuál masculino",
+            "mamá",
+            "pensar"
+          ],
+          "answer": 3,
+          "explanation": "думать significa «pensar». Conectores y turnos conversacionales básicos."
+        },
+        {
+          "prompt": "En Conversación: ¿qué significa знать?",
+          "options": [
+            "familia",
+            "papá",
+            "padres",
+            "saber"
+          ],
+          "answer": 3,
+          "explanation": "знать significa «saber». Conectores y turnos conversacionales básicos."
+        },
+        {
+          "prompt": "En Conversación: ¿qué significa понимать?",
+          "options": [
+            "hermana",
+            "hermano",
+            "hijo",
+            "entender"
+          ],
+          "answer": 3,
+          "explanation": "понимать significa «entender». Conectores y turnos conversacionales básicos."
+        },
+        {
+          "prompt": "En Conversación: ¿qué significa да?",
+          "options": [
+            "sí",
+            "amigo",
+            "hija",
+            "amiga"
+          ],
+          "answer": 0,
+          "explanation": "да significa «sí». Conectores y turnos conversacionales básicos."
+        },
+        {
+          "prompt": "En Conversación: ¿qué significa нет?",
+          "options": [
+            "niño/a",
+            "no",
+            "gente",
+            "persona"
+          ],
+          "answer": 1,
+          "explanation": "нет significa «no». Conectores y turnos conversacionales básicos."
+        }
+      ]
+    },
+    {
+      "id": "route:1:24",
+      "title": "Aspecto perfectivo",
+      "exercises": [
+        {
+          "prompt": "En Aspecto perfectivo: ¿qué significa дом?",
+          "options": [
+            "casa",
+            "cuál / que",
+            "cuál masculino",
+            "mamá"
+          ],
+          "answer": 0,
+          "explanation": "дом significa «casa». Contrastes frecuentes de acción completada, sin sobrecargar teoría."
+        },
+        {
+          "prompt": "En Aspecto perfectivo: ¿qué significa город?",
+          "options": [
+            "padres",
+            "ciudad",
+            "familia",
+            "papá"
+          ],
+          "answer": 1,
+          "explanation": "город significa «ciudad». Contrastes frecuentes de acción completada, sin sobrecargar teoría."
+        },
+        {
+          "prompt": "En Aspecto perfectivo: ¿qué significa человек?",
+          "options": [
+            "hijo",
+            "persona",
+            "hermana",
+            "hermano"
+          ],
+          "answer": 1,
+          "explanation": "человек significa «persona». Contrastes frecuentes de acción completada, sin sobrecargar teoría."
+        },
+        {
+          "prompt": "En Aspecto perfectivo: ¿qué significa вода?",
+          "options": [
+            "amiga",
+            "agua",
+            "amigo",
+            "hija"
+          ],
+          "answer": 1,
+          "explanation": "вода significa «agua». Contrastes frecuentes de acción completada, sin sobrecargar teoría."
+        },
+        {
+          "prompt": "En Aspecto perfectivo: ¿qué significa да?",
+          "options": [
+            "gente",
+            "hombre",
+            "sí",
+            "niño/a"
+          ],
+          "answer": 2,
+          "explanation": "да significa «sí». Contrastes frecuentes de acción completada, sin sobrecargar teoría."
+        }
+      ]
+    },
+    {
+      "id": "route:1:25",
+      "title": "Instrumental",
+      "exercises": [
+        {
+          "prompt": "En Instrumental: ¿qué significa друг?",
+          "options": [
+            "familia",
+            "amigo",
+            "papá",
+            "mamá"
+          ],
+          "answer": 1,
+          "explanation": "друг significa «amigo». Compañía (с) y herramienta en patrones frecuentes."
+        },
+        {
+          "prompt": "En Instrumental: ¿qué significa работать?",
+          "options": [
+            "padres",
+            "hermana",
+            "trabajar",
+            "hermano"
+          ],
+          "answer": 2,
+          "explanation": "работать significa «trabajar». Compañía (с) y herramienta en patrones frecuentes."
+        },
+        {
+          "prompt": "En Instrumental: ¿qué significa писать?",
+          "options": [
+            "hijo",
+            "amiga",
+            "escribir",
+            "hija"
+          ],
+          "answer": 2,
+          "explanation": "писать significa «escribir». Compañía (с) y herramienta en patrones frecuentes."
+        },
+        {
+          "prompt": "En Instrumental: ¿qué significa да?",
+          "options": [
+            "persona",
+            "niño/a",
+            "sí",
+            "gente"
+          ],
+          "answer": 2,
+          "explanation": "да significa «sí». Compañía (с) y herramienta en patrones frecuentes."
+        },
+        {
+          "prompt": "En Instrumental: ¿qué significa нет?",
+          "options": [
+            "hombre",
+            "casa",
+            "no",
+            "mujer"
+          ],
+          "answer": 2,
+          "explanation": "нет significa «no». Compañía (с) y herramienta en patrones frecuentes."
+        }
+      ]
+    },
+    {
+      "id": "route:1:26",
+      "title": "Cuerpo y salud",
+      "exercises": [
+        {
+          "prompt": "En Cuerpo y salud: ¿qué significa голова?",
+          "options": [
+            "papá",
+            "padres",
+            "cabeza",
+            "familia"
+          ],
+          "answer": 2,
+          "explanation": "голова significa «cabeza». Partes del cuerpo, síntomas y pedir ayuda."
+        },
+        {
+          "prompt": "En Cuerpo y salud: ¿qué significa рука?",
+          "options": [
+            "hermano",
+            "hijo",
+            "mano/brazo",
+            "hermana"
+          ],
+          "answer": 2,
+          "explanation": "рука significa «mano/brazo». Partes del cuerpo, síntomas y pedir ayuda."
+        },
+        {
+          "prompt": "En Cuerpo y salud: ¿qué significa врач?",
+          "options": [
+            "amigo",
+            "hija",
+            "amiga",
+            "médico"
+          ],
+          "answer": 3,
+          "explanation": "врач significa «médico». Partes del cuerpo, síntomas y pedir ayuda."
+        },
+        {
+          "prompt": "En Cuerpo y salud: ¿qué significa да?",
+          "options": [
+            "gente",
+            "persona",
+            "niño/a",
+            "sí"
+          ],
+          "answer": 3,
+          "explanation": "да significa «sí». Partes del cuerpo, síntomas y pedir ayuda."
+        },
+        {
+          "prompt": "En Cuerpo y salud: ¿qué significa нет?",
+          "options": [
+            "mujer",
+            "hombre",
+            "casa",
+            "no"
+          ],
+          "answer": 3,
+          "explanation": "нет significa «no». Partes del cuerpo, síntomas y pedir ayuda."
+        }
+      ]
+    },
+    {
+      "id": "route:1:27",
+      "title": "Genitivo 2",
+      "exercises": [
+        {
+          "prompt": "En Genitivo 2: ¿qué significa нет?",
+          "options": [
+            "padres",
+            "familia",
+            "hermano",
+            "no"
+          ],
+          "answer": 3,
+          "explanation": "нет significa «no». Genitivo plural y expresiones comunes."
+        },
+        {
+          "prompt": "En Genitivo 2: ¿qué significa вода?",
+          "options": [
+            "hijo",
+            "hermana",
+            "hija",
+            "agua"
+          ],
+          "answer": 3,
+          "explanation": "вода significa «agua». Genitivo plural y expresiones comunes."
+        },
+        {
+          "prompt": "En Genitivo 2: ¿qué significa молоко?",
+          "options": [
+            "leche",
+            "amiga",
+            "amigo",
+            "persona"
+          ],
+          "answer": 0,
+          "explanation": "молоко significa «leche». Genitivo plural y expresiones comunes."
+        },
+        {
+          "prompt": "En Genitivo 2: ¿qué significa хлеб?",
+          "options": [
+            "hombre",
+            "pan",
+            "niño/a",
+            "gente"
+          ],
+          "answer": 1,
+          "explanation": "хлеб significa «pan». Genitivo plural y expresiones comunes."
+        },
+        {
+          "prompt": "En Genitivo 2: ¿qué significa да?",
+          "options": [
+            "departamento",
+            "sí",
+            "casa",
+            "mujer"
+          ],
+          "answer": 1,
+          "explanation": "да significa «sí». Genitivo plural y expresiones comunes."
+        }
+      ]
+    },
+    {
+      "id": "route:1:28",
+      "title": "Adjetivo 3",
+      "exercises": [
+        {
+          "prompt": "En Adjetivo 3: ¿qué significa хороший?",
+          "options": [
+            "hermano",
+            "bueno",
+            "padres",
+            "familia"
+          ],
+          "answer": 1,
+          "explanation": "хороший significa «bueno». Describir propiedades con sustantivos y casos ya vistos."
+        },
+        {
+          "prompt": "En Adjetivo 3: ¿qué significa большой?",
+          "options": [
+            "hija",
+            "grande",
+            "hijo",
+            "hermana"
+          ],
+          "answer": 1,
+          "explanation": "большой significa «grande». Describir propiedades con sustantivos y casos ya vistos."
+        },
+        {
+          "prompt": "En Adjetivo 3: ¿qué significa маленький?",
+          "options": [
+            "persona",
+            "pequeño",
+            "amiga",
+            "amigo"
+          ],
+          "answer": 1,
+          "explanation": "маленький significa «pequeño». Describir propiedades con sustantivos y casos ya vistos."
+        },
+        {
+          "prompt": "En Adjetivo 3: ¿qué significa новый?",
+          "options": [
+            "gente",
+            "hombre",
+            "nuevo",
+            "niño/a"
+          ],
+          "answer": 2,
+          "explanation": "новый significa «nuevo». Describir propiedades con sustantivos y casos ya vistos."
+        },
+        {
+          "prompt": "En Adjetivo 3: ¿qué significa да?",
+          "options": [
+            "mujer",
+            "departamento",
+            "sí",
+            "casa"
+          ],
+          "answer": 2,
+          "explanation": "да significa «sí». Describir propiedades con sustantivos y casos ya vistos."
+        }
+      ]
+    },
+    {
+      "id": "route:1:29",
+      "title": "Corto y adverbios",
+      "exercises": [
+        {
+          "prompt": "En Corto y adverbios: ¿qué significa дом?",
+          "options": [
+            "padres",
+            "hermana",
+            "casa",
+            "hermano"
+          ],
+          "answer": 2,
+          "explanation": "дом significa «casa». Adverbios frecuentes, estados de ánimo y colocación."
+        },
+        {
+          "prompt": "En Corto y adverbios: ¿qué significa город?",
+          "options": [
+            "hijo",
+            "amigo",
+            "ciudad",
+            "hija"
+          ],
+          "answer": 2,
+          "explanation": "город significa «ciudad». Adverbios frecuentes, estados de ánimo y colocación."
+        },
+        {
+          "prompt": "En Corto y adverbios: ¿qué significa человек?",
+          "options": [
+            "amiga",
+            "niño/a",
+            "persona",
+            "gente"
+          ],
+          "answer": 2,
+          "explanation": "человек significa «persona». Adverbios frecuentes, estados de ánimo y colocación."
+        },
+        {
+          "prompt": "En Corto y adverbios: ¿qué significa вода?",
+          "options": [
+            "hombre",
+            "departamento",
+            "agua",
+            "mujer"
+          ],
+          "answer": 2,
+          "explanation": "вода significa «agua». Adverbios frecuentes, estados de ánimo y colocación."
+        },
+        {
+          "prompt": "En Corto y adverbios: ¿qué significa да?",
+          "options": [
+            "puerta",
+            "habitación",
+            "ventana",
+            "sí"
+          ],
+          "answer": 3,
+          "explanation": "да significa «sí». Adverbios frecuentes, estados de ánimo y colocación."
+        }
+      ]
+    },
+    {
+      "id": "route:2:0",
+      "title": "Educación",
+      "exercises": [
+        {
+          "prompt": "En Educación: ¿qué significa школа?",
+          "options": [
+            "hermana",
+            "hija",
+            "escuela",
+            "hijo"
+          ],
+          "answer": 2,
+          "explanation": "школа significa «escuela». Escuela, materias, estudiar y aprender."
+        },
+        {
+          "prompt": "En Educación: ¿qué significa учиться?",
+          "options": [
+            "amiga",
+            "amigo",
+            "persona",
+            "estudiar"
+          ],
+          "answer": 3,
+          "explanation": "учиться significa «estudiar». Escuela, materias, estudiar y aprender."
+        },
+        {
+          "prompt": "En Educación: ¿qué significa студент?",
+          "options": [
+            "niño/a",
+            "gente",
+            "hombre",
+            "estudiante"
+          ],
+          "answer": 3,
+          "explanation": "студент significa «estudiante». Escuela, materias, estudiar y aprender."
+        },
+        {
+          "prompt": "En Educación: ¿qué significa да?",
+          "options": [
+            "casa",
+            "mujer",
+            "departamento",
+            "sí"
+          ],
+          "answer": 3,
+          "explanation": "да significa «sí». Escuela, materias, estudiar y aprender."
+        },
+        {
+          "prompt": "En Educación: ¿qué significa нет?",
+          "options": [
+            "no",
+            "puerta",
+            "habitación",
+            "ventana"
+          ],
+          "answer": 0,
+          "explanation": "нет significa «no». Escuela, materias, estudiar y aprender."
+        }
+      ]
+    },
+    {
+      "id": "route:2:1",
+      "title": "Países e idiomas",
+      "exercises": [
+        {
+          "prompt": "En Países e idiomas: ¿qué significa да?",
+          "options": [
+            "persona",
+            "amiga",
+            "gente",
+            "sí"
+          ],
+          "answer": 3,
+          "explanation": "да significa «sí». Países, nacionalidades e idiomas."
+        },
+        {
+          "prompt": "En Países e idiomas: ¿qué significa нет?",
+          "options": [
+            "no",
+            "hombre",
+            "niño/a",
+            "mujer"
+          ],
+          "answer": 0,
+          "explanation": "нет significa «no». Países, nacionalidades e idiomas."
+        },
+        {
+          "prompt": "En Países e idiomas: ¿qué significa привет?",
+          "options": [
+            "habitación",
+            "hola informal",
+            "departamento",
+            "casa"
+          ],
+          "answer": 1,
+          "explanation": "привет significa «hola informal». Países, nacionalidades e idiomas."
+        },
+        {
+          "prompt": "En Países e idiomas: ¿qué significa здравствуйте?",
+          "options": [
+            "mesa",
+            "hola formal",
+            "ventana",
+            "puerta"
+          ],
+          "answer": 1,
+          "explanation": "здравствуйте significa «hola formal». Países, nacionalidades e idiomas."
+        },
+        {
+          "prompt": "En Países e idiomas: ¿qué significa пока?",
+          "options": [
+            "ciudad",
+            "chao",
+            "cama",
+            "silla"
+          ],
+          "answer": 1,
+          "explanation": "пока significa «chao». Países, nacionalidades e idiomas."
+        }
+      ]
+    },
+    {
+      "id": "route:2:2",
+      "title": "Casa",
+      "exercises": [
+        {
+          "prompt": "En Casa: ¿qué significa дом?",
+          "options": [
+            "amigo",
+            "casa",
+            "hija",
+            "hijo"
+          ],
+          "answer": 1,
+          "explanation": "дом significa «casa». Habitaciones, mobiliario y objetos del hogar."
+        },
+        {
+          "prompt": "En Casa: ¿qué significa комната?",
+          "options": [
+            "gente",
+            "habitación",
+            "persona",
+            "amiga"
+          ],
+          "answer": 1,
+          "explanation": "комната significa «habitación». Habitaciones, mobiliario y objetos del hogar."
+        },
+        {
+          "prompt": "En Casa: ¿qué significa стол?",
+          "options": [
+            "niño/a",
+            "mujer",
+            "mesa",
+            "hombre"
+          ],
+          "answer": 2,
+          "explanation": "стол significa «mesa». Habitaciones, mobiliario y objetos del hogar."
+        },
+        {
+          "prompt": "En Casa: ¿qué significa стул?",
+          "options": [
+            "departamento",
+            "ventana",
+            "silla",
+            "puerta"
+          ],
+          "answer": 2,
+          "explanation": "стул significa «silla». Habitaciones, mobiliario y objetos del hogar."
+        },
+        {
+          "prompt": "En Casa: ¿qué significa да?",
+          "options": [
+            "cama",
+            "calle",
+            "sí",
+            "ciudad"
+          ],
+          "answer": 2,
+          "explanation": "да significa «sí». Habitaciones, mobiliario y objetos del hogar."
+        }
+      ]
+    },
+    {
+      "id": "route:2:3",
+      "title": "Verbos pronominales",
+      "exercises": [
+        {
+          "prompt": "En Verbos pronominales: ¿qué significa день?",
+          "options": [
+            "hija",
+            "amiga",
+            "día",
+            "amigo"
+          ],
+          "answer": 2,
+          "explanation": "день significa «día». Verbos en -ся en rutinas y acciones cotidianas."
+        },
+        {
+          "prompt": "En Verbos pronominales: ¿qué significa утро?",
+          "options": [
+            "persona",
+            "niño/a",
+            "mañana",
+            "gente"
+          ],
+          "answer": 2,
+          "explanation": "утро significa «mañana». Verbos en -ся en rutinas y acciones cotidianas."
+        },
+        {
+          "prompt": "En Verbos pronominales: ¿qué significa работать?",
+          "options": [
+            "hombre",
+            "casa",
+            "trabajar",
+            "mujer"
+          ],
+          "answer": 2,
+          "explanation": "работать significa «trabajar». Verbos en -ся en rutinas y acciones cotidianas."
+        },
+        {
+          "prompt": "En Verbos pronominales: ¿qué significa спать?",
+          "options": [
+            "habitación",
+            "departamento",
+            "puerta",
+            "dormir"
+          ],
+          "answer": 3,
+          "explanation": "спать significa «dormir». Verbos en -ся en rutinas y acciones cotidianas."
+        },
+        {
+          "prompt": "En Verbos pronominales: ¿qué significa да?",
+          "options": [
+            "mesa",
+            "ventana",
+            "silla",
+            "sí"
+          ],
+          "answer": 3,
+          "explanation": "да significa «sí». Verbos en -ся en rutinas y acciones cotidianas."
+        }
+      ]
+    },
+    {
+      "id": "route:2:4",
+      "title": "Tiempo y rutina",
+      "exercises": [
+        {
+          "prompt": "En Tiempo y rutina: ¿qué significa день?",
+          "options": [
+            "amiga",
+            "amigo",
+            "persona",
+            "día"
+          ],
+          "answer": 3,
+          "explanation": "день significa «día». Días, frecuencia y rutina diaria."
+        },
+        {
+          "prompt": "En Tiempo y rutina: ¿qué significa утро?",
+          "options": [
+            "niño/a",
+            "gente",
+            "hombre",
+            "mañana"
+          ],
+          "answer": 3,
+          "explanation": "утро significa «mañana». Días, frecuencia y rutina diaria."
+        },
+        {
+          "prompt": "En Tiempo y rutina: ¿qué significa работать?",
+          "options": [
+            "casa",
+            "mujer",
+            "departamento",
+            "trabajar"
+          ],
+          "answer": 3,
+          "explanation": "работать significa «trabajar». Días, frecuencia y rutina diaria."
+        },
+        {
+          "prompt": "En Tiempo y rutina: ¿qué significa спать?",
+          "options": [
+            "dormir",
+            "puerta",
+            "habitación",
+            "ventana"
+          ],
+          "answer": 0,
+          "explanation": "спать significa «dormir». Días, frecuencia y rutina diaria."
+        },
+        {
+          "prompt": "En Tiempo y rutina: ¿qué significa да?",
+          "options": [
+            "cama",
+            "sí",
+            "silla",
+            "mesa"
+          ],
+          "answer": 1,
+          "explanation": "да significa «sí». Días, frecuencia y rutina diaria."
+        }
+      ]
+    },
+    {
+      "id": "route:2:5",
+      "title": "Imperativo 1",
+      "exercises": [
+        {
+          "prompt": "En Imperativo 1: ¿qué significa дом?",
+          "options": [
+            "casa",
+            "gente",
+            "amiga",
+            "niño/a"
+          ],
+          "answer": 0,
+          "explanation": "дом significa «casa». Instrucciones y pedidos sencillos."
+        },
+        {
+          "prompt": "En Imperativo 1: ¿qué significa город?",
+          "options": [
+            "departamento",
+            "ciudad",
+            "mujer",
+            "hombre"
+          ],
+          "answer": 1,
+          "explanation": "город significa «ciudad». Instrucciones y pedidos sencillos."
+        },
+        {
+          "prompt": "En Imperativo 1: ¿qué significa человек?",
+          "options": [
+            "ventana",
+            "persona",
+            "puerta",
+            "habitación"
+          ],
+          "answer": 1,
+          "explanation": "человек significa «persona». Instrucciones y pedidos sencillos."
+        },
+        {
+          "prompt": "En Imperativo 1: ¿qué significa вода?",
+          "options": [
+            "cama",
+            "agua",
+            "silla",
+            "mesa"
+          ],
+          "answer": 1,
+          "explanation": "вода significa «agua». Instrucciones y pedidos sencillos."
+        },
+        {
+          "prompt": "En Imperativo 1: ¿qué significa да?",
+          "options": [
+            "calle",
+            "tienda",
+            "sí",
+            "escuela"
+          ],
+          "answer": 2,
+          "explanation": "да significa «sí». Instrucciones y pedidos sencillos."
+        }
+      ]
+    },
+    {
+      "id": "route:2:6",
+      "title": "Movimiento 1",
+      "exercises": [
+        {
+          "prompt": "En Movimiento 1: ¿qué significa идти?",
+          "options": [
+            "mujer",
+            "ir a pie",
+            "hombre",
+            "niño/a"
+          ],
+          "answer": 1,
+          "explanation": "идти significa «ir a pie». Verbos идти/ходить y ехать/ездить en contextos iniciales."
+        },
+        {
+          "prompt": "En Movimiento 1: ¿qué significa ехать?",
+          "options": [
+            "casa",
+            "habitación",
+            "ir en transporte",
+            "departamento"
+          ],
+          "answer": 2,
+          "explanation": "ехать significa «ir en transporte». Verbos идти/ходить y ехать/ездить en contextos iniciales."
+        },
+        {
+          "prompt": "En Movimiento 1: ¿qué significa да?",
+          "options": [
+            "puerta",
+            "mesa",
+            "sí",
+            "ventana"
+          ],
+          "answer": 2,
+          "explanation": "да significa «sí». Verbos идти/ходить y ехать/ездить en contextos iniciales."
+        },
+        {
+          "prompt": "En Movimiento 1: ¿qué significa нет?",
+          "options": [
+            "silla",
+            "ciudad",
+            "no",
+            "cama"
+          ],
+          "answer": 2,
+          "explanation": "нет significa «no». Verbos идти/ходить y ехать/ездить en contextos iniciales."
+        },
+        {
+          "prompt": "En Movimiento 1: ¿qué significa привет?",
+          "options": [
+            "calle",
+            "tienda",
+            "hola informal",
+            "escuela"
+          ],
+          "answer": 2,
+          "explanation": "привет significa «hola informal». Verbos идти/ходить y ехать/ездить en contextos iniciales."
+        }
+      ]
+    },
+    {
+      "id": "route:2:7",
+      "title": "Ciudad",
+      "exercises": [
+        {
+          "prompt": "En Ciudad: ¿qué significa город?",
+          "options": [
+            "gente",
+            "hombre",
+            "ciudad",
+            "niño/a"
+          ],
+          "answer": 2,
+          "explanation": "город significa «ciudad». Servicios, edificios e infraestructura urbana."
+        },
+        {
+          "prompt": "En Ciudad: ¿qué significa улица?",
+          "options": [
+            "mujer",
+            "departamento",
+            "calle",
+            "casa"
+          ],
+          "answer": 2,
+          "explanation": "улица significa «calle». Servicios, edificios e infraestructura urbana."
+        },
+        {
+          "prompt": "En Ciudad: ¿qué significa метро?",
+          "options": [
+            "puerta",
+            "habitación",
+            "ventana",
+            "metro"
+          ],
+          "answer": 3,
+          "explanation": "метро significa «metro». Servicios, edificios e infraestructura urbana."
+        },
+        {
+          "prompt": "En Ciudad: ¿qué significa магазин?",
+          "options": [
+            "silla",
+            "mesa",
+            "cama",
+            "tienda"
+          ],
+          "answer": 3,
+          "explanation": "магазин significa «tienda». Servicios, edificios e infraestructura urbana."
+        },
+        {
+          "prompt": "En Ciudad: ¿qué significa да?",
+          "options": [
+            "trabajo",
+            "escuela",
+            "estación",
+            "sí"
+          ],
+          "answer": 3,
+          "explanation": "да significa «sí». Servicios, edificios e infraestructura urbana."
+        }
+      ]
+    },
+    {
+      "id": "route:2:8",
+      "title": "Imperativo 2",
+      "exercises": [
+        {
+          "prompt": "En Imperativo 2: ¿qué significa дом?",
+          "options": [
+            "mujer",
+            "hombre",
+            "departamento",
+            "casa"
+          ],
+          "answer": 3,
+          "explanation": "дом significa «casa». Indicaciones y secuencias de instrucciones."
+        },
+        {
+          "prompt": "En Imperativo 2: ¿qué significa город?",
+          "options": [
+            "puerta",
+            "habitación",
+            "ventana",
+            "ciudad"
+          ],
+          "answer": 3,
+          "explanation": "город significa «ciudad». Indicaciones y secuencias de instrucciones."
+        },
+        {
+          "prompt": "En Imperativo 2: ¿qué significa человек?",
+          "options": [
+            "persona",
+            "silla",
+            "mesa",
+            "cama"
+          ],
+          "answer": 0,
+          "explanation": "человек significa «persona». Indicaciones y secuencias de instrucciones."
+        },
+        {
+          "prompt": "En Imperativo 2: ¿qué significa вода?",
+          "options": [
+            "tienda",
+            "agua",
+            "escuela",
+            "calle"
+          ],
+          "answer": 1,
+          "explanation": "вода significa «agua». Indicaciones y secuencias de instrucciones."
+        },
+        {
+          "prompt": "En Imperativo 2: ¿qué significa да?",
+          "options": [
+            "estación",
+            "sí",
+            "metro",
+            "trabajo"
+          ],
+          "answer": 1,
+          "explanation": "да significa «sí». Indicaciones y secuencias de instrucciones."
+        }
+      ]
+    },
+    {
+      "id": "route:2:9",
+      "title": "Algo y alguien",
+      "exercises": [
+        {
+          "prompt": "En Algo y alguien: ¿qué significa дом?",
+          "options": [
+            "habitación",
+            "casa",
+            "departamento",
+            "mujer"
+          ],
+          "answer": 1,
+          "explanation": "дом significa «casa». Pronombres indefinidos frecuentes: кто-то, что-то, кто-нибудь."
+        },
+        {
+          "prompt": "En Algo y alguien: ¿qué significa город?",
+          "options": [
+            "mesa",
+            "ciudad",
+            "ventana",
+            "puerta"
+          ],
+          "answer": 1,
+          "explanation": "город significa «ciudad». Pronombres indefinidos frecuentes: кто-то, что-то, кто-нибудь."
+        },
+        {
+          "prompt": "En Algo y alguien: ¿qué significa человек?",
+          "options": [
+            "calle",
+            "persona",
+            "cama",
+            "silla"
+          ],
+          "answer": 1,
+          "explanation": "человек significa «persona». Pronombres indefinidos frecuentes: кто-то, что-то, кто-нибудь."
+        },
+        {
+          "prompt": "En Algo y alguien: ¿qué significa вода?",
+          "options": [
+            "escuela",
+            "trabajo",
+            "agua",
+            "tienda"
+          ],
+          "answer": 2,
+          "explanation": "вода significa «agua». Pronombres indefinidos frecuentes: кто-то, что-то, кто-нибудь."
+        },
+        {
+          "prompt": "En Algo y alguien: ¿qué significa да?",
+          "options": [
+            "metro",
+            "parque",
+            "sí",
+            "estación"
+          ],
+          "answer": 2,
+          "explanation": "да significa «sí». Pronombres indefinidos frecuentes: кто-то, что-то, кто-нибудь."
+        }
+      ]
+    },
+    {
+      "id": "route:2:10",
+      "title": "Tecnología",
+      "exercises": [
+        {
+          "prompt": "En Tecnología: ¿qué significa да?",
+          "options": [
+            "puerta",
+            "mesa",
+            "sí",
+            "ventana"
+          ],
+          "answer": 2,
+          "explanation": "да significa «sí». Dispositivos, internet y acciones digitales."
+        },
+        {
+          "prompt": "En Tecnología: ¿qué significa нет?",
+          "options": [
+            "silla",
+            "ciudad",
+            "no",
+            "cama"
+          ],
+          "answer": 2,
+          "explanation": "нет significa «no». Dispositivos, internet y acciones digitales."
+        },
+        {
+          "prompt": "En Tecnología: ¿qué significa привет?",
+          "options": [
+            "calle",
+            "tienda",
+            "hola informal",
+            "escuela"
+          ],
+          "answer": 2,
+          "explanation": "привет significa «hola informal». Dispositivos, internet y acciones digitales."
+        },
+        {
+          "prompt": "En Tecnología: ¿qué significa здравствуйте?",
+          "options": [
+            "trabajo",
+            "estación",
+            "hola formal",
+            "metro"
+          ],
+          "answer": 2,
+          "explanation": "здравствуйте significa «hola formal». Dispositivos, internet y acciones digitales."
+        },
+        {
+          "prompt": "En Tecnología: ¿qué significa пока?",
+          "options": [
+            "agua",
+            "parque",
+            "pan",
+            "chao"
+          ],
+          "answer": 3,
+          "explanation": "пока significa «chao». Dispositivos, internet y acciones digitales."
+        }
+      ]
+    },
+    {
+      "id": "route:2:11",
+      "title": "Futuro",
+      "exercises": [
+        {
+          "prompt": "En Futuro: ¿qué significa я?",
+          "options": [
+            "ventana",
+            "silla",
+            "yo",
+            "mesa"
+          ],
+          "answer": 2,
+          "explanation": "я significa «yo». Futuro perfectivo y patrones básicos de intención."
+        },
+        {
+          "prompt": "En Futuro: ¿qué significa ты?",
+          "options": [
+            "ciudad",
+            "cama",
+            "calle",
+            "tú informal"
+          ],
+          "answer": 3,
+          "explanation": "ты significa «tú informal». Futuro perfectivo y patrones básicos de intención."
+        },
+        {
+          "prompt": "En Futuro: ¿qué significa он?",
+          "options": [
+            "tienda",
+            "escuela",
+            "trabajo",
+            "él"
+          ],
+          "answer": 3,
+          "explanation": "он significa «él». Futuro perfectivo y patrones básicos de intención."
+        },
+        {
+          "prompt": "En Futuro: ¿qué significa она?",
+          "options": [
+            "estación",
+            "metro",
+            "parque",
+            "ella"
+          ],
+          "answer": 3,
+          "explanation": "она significa «ella». Futuro perfectivo y patrones básicos de intención."
+        },
+        {
+          "prompt": "En Futuro: ¿qué significa мы?",
+          "options": [
+            "nosotros",
+            "pan",
+            "agua",
+            "leche"
+          ],
+          "answer": 0,
+          "explanation": "мы significa «nosotros». Futuro perfectivo y patrones básicos de intención."
+        }
+      ]
+    },
+    {
+      "id": "route:2:12",
+      "title": "Profesión",
+      "exercises": [
+        {
+          "prompt": "En Profesión: ¿qué significa работа?",
+          "options": [
+            "habitación",
+            "departamento",
+            "puerta",
+            "trabajo"
+          ],
+          "answer": 3,
+          "explanation": "работа significa «trabajo». Trabajo, ocupaciones y lugares laborales."
+        },
+        {
+          "prompt": "En Profesión: ¿qué significa врач?",
+          "options": [
+            "médico",
+            "mesa",
+            "ventana",
+            "silla"
+          ],
+          "answer": 0,
+          "explanation": "врач significa «médico». Trabajo, ocupaciones y lugares laborales."
+        },
+        {
+          "prompt": "En Profesión: ¿qué significa учитель?",
+          "options": [
+            "calle",
+            "profesor",
+            "ciudad",
+            "cama"
+          ],
+          "answer": 1,
+          "explanation": "учитель significa «profesor». Trabajo, ocupaciones y lugares laborales."
+        },
+        {
+          "prompt": "En Profesión: ¿qué significa студент?",
+          "options": [
+            "metro",
+            "estudiante",
+            "tienda",
+            "escuela"
+          ],
+          "answer": 1,
+          "explanation": "студент significa «estudiante». Trabajo, ocupaciones y lugares laborales."
+        },
+        {
+          "prompt": "En Profesión: ¿qué significa да?",
+          "options": [
+            "agua",
+            "sí",
+            "parque",
+            "estación"
+          ],
+          "answer": 1,
+          "explanation": "да significa «sí». Trabajo, ocupaciones y lugares laborales."
+        }
+      ]
+    },
+    {
+      "id": "route:2:13",
+      "title": "Poner",
+      "exercises": [
+        {
+          "prompt": "En Poner: ¿qué significa один?",
+          "options": [
+            "silla",
+            "uno",
+            "mesa",
+            "ventana"
+          ],
+          "answer": 1,
+          "explanation": "один significa «uno». Verbos de colocación: класть, положить, ставить, повесить en contexto."
+        },
+        {
+          "prompt": "En Poner: ¿qué significa два?",
+          "options": [
+            "calle",
+            "dos",
+            "ciudad",
+            "cama"
+          ],
+          "answer": 1,
+          "explanation": "два significa «dos». Verbos de colocación: класть, положить, ставить, повесить en contexto."
+        },
+        {
+          "prompt": "En Poner: ¿qué significa сколько?",
+          "options": [
+            "escuela",
+            "trabajo",
+            "cuánto",
+            "tienda"
+          ],
+          "answer": 2,
+          "explanation": "сколько significa «cuánto». Verbos de colocación: класть, положить, ставить, повесить en contexto."
+        },
+        {
+          "prompt": "En Poner: ¿qué significa да?",
+          "options": [
+            "metro",
+            "parque",
+            "sí",
+            "estación"
+          ],
+          "answer": 2,
+          "explanation": "да significa «sí». Verbos de colocación: класть, положить, ставить, повесить en contexto."
+        },
+        {
+          "prompt": "En Poner: ¿qué significa нет?",
+          "options": [
+            "agua",
+            "leche",
+            "no",
+            "pan"
+          ],
+          "answer": 2,
+          "explanation": "нет significa «no». Verbos de colocación: класть, положить, ставить, повесить en contexto."
+        }
+      ]
+    },
+    {
+      "id": "route:2:14",
+      "title": "Comida 2",
+      "exercises": [
+        {
+          "prompt": "En Comida 2: ¿qué significa хлеб?",
+          "options": [
+            "habitación",
+            "ventana",
+            "pan",
+            "puerta"
+          ],
+          "answer": 2,
+          "explanation": "хлеб significa «pan». Preferencias, sabores y hábitos alimentarios."
+        },
+        {
+          "prompt": "En Comida 2: ¿qué significa вода?",
+          "options": [
+            "mesa",
+            "cama",
+            "agua",
+            "silla"
+          ],
+          "answer": 2,
+          "explanation": "вода significa «agua». Preferencias, sabores y hábitos alimentarios."
+        },
+        {
+          "prompt": "En Comida 2: ¿qué significa молоко?",
+          "options": [
+            "ciudad",
+            "escuela",
+            "leche",
+            "calle"
+          ],
+          "answer": 2,
+          "explanation": "молоко significa «leche». Preferencias, sabores y hábitos alimentarios."
+        },
+        {
+          "prompt": "En Comida 2: ¿qué significa яблоко?",
+          "options": [
+            "trabajo",
+            "tienda",
+            "metro",
+            "manzana"
+          ],
+          "answer": 3,
+          "explanation": "яблоко significa «manzana». Preferencias, sabores y hábitos alimentarios."
+        },
+        {
+          "prompt": "En Comida 2: ¿qué significa чай?",
+          "options": [
+            "parque",
+            "estación",
+            "café",
+            "té"
+          ],
+          "answer": 3,
+          "explanation": "чай significa «té». Preferencias, sabores y hábitos alimentarios."
+        }
+      ]
+    },
+    {
+      "id": "route:2:15",
+      "title": "Conversación 2",
+      "exercises": [
+        {
+          "prompt": "En Conversación 2: ¿qué significa думать?",
+          "options": [
+            "silla",
+            "mesa",
+            "cama",
+            "pensar"
+          ],
+          "answer": 3,
+          "explanation": "думать significa «pensar». Explicar preferencias, razones y opiniones sencillas."
+        },
+        {
+          "prompt": "En Conversación 2: ¿qué significa знать?",
+          "options": [
+            "calle",
+            "ciudad",
+            "escuela",
+            "saber"
+          ],
+          "answer": 3,
+          "explanation": "знать significa «saber». Explicar preferencias, razones y opiniones sencillas."
+        },
+        {
+          "prompt": "En Conversación 2: ¿qué significa понимать?",
+          "options": [
+            "trabajo",
+            "tienda",
+            "metro",
+            "entender"
+          ],
+          "answer": 3,
+          "explanation": "понимать significa «entender». Explicar preferencias, razones y opiniones sencillas."
+        },
+        {
+          "prompt": "En Conversación 2: ¿qué significa да?",
+          "options": [
+            "sí",
+            "parque",
+            "estación",
+            "agua"
+          ],
+          "answer": 0,
+          "explanation": "да significa «sí». Explicar preferencias, razones y opiniones sencillas."
+        },
+        {
+          "prompt": "En Conversación 2: ¿qué significa нет?",
+          "options": [
+            "té",
+            "no",
+            "leche",
+            "pan"
+          ],
+          "answer": 1,
+          "explanation": "нет significa «no». Explicar preferencias, razones y opiniones sencillas."
+        }
+      ]
+    },
+    {
+      "id": "route:2:16",
+      "title": "Subjuntivo",
+      "exercises": [
+        {
+          "prompt": "En Subjuntivo: ¿qué significa дом?",
+          "options": [
+            "casa",
+            "calle",
+            "cama",
+            "escuela"
+          ],
+          "answer": 0,
+          "explanation": "дом significa «casa». бы para deseos e hipótesis con modelos frecuentes."
+        },
+        {
+          "prompt": "En Subjuntivo: ¿qué significa город?",
+          "options": [
+            "metro",
+            "ciudad",
+            "trabajo",
+            "tienda"
+          ],
+          "answer": 1,
+          "explanation": "город significa «ciudad». бы para deseos e hipótesis con modelos frecuentes."
+        },
+        {
+          "prompt": "En Subjuntivo: ¿qué significa человек?",
+          "options": [
+            "pan",
+            "persona",
+            "parque",
+            "estación"
+          ],
+          "answer": 1,
+          "explanation": "человек significa «persona». бы para deseos e hipótesis con modelos frecuentes."
+        },
+        {
+          "prompt": "En Subjuntivo: ¿qué significa вода?",
+          "options": [
+            "café",
+            "agua",
+            "té",
+            "leche"
+          ],
+          "answer": 1,
+          "explanation": "вода significa «agua». бы para deseos e hipótesis con modelos frecuentes."
+        },
+        {
+          "prompt": "En Subjuntivo: ¿qué significa да?",
+          "options": [
+            "jugo",
+            "carne",
+            "sí",
+            "manzana"
+          ],
+          "answer": 2,
+          "explanation": "да significa «sí». бы para deseos e hipótesis con modelos frecuentes."
+        }
+      ]
+    },
+    {
+      "id": "route:2:17",
+      "title": "Futuro compuesto",
+      "exercises": [
+        {
+          "prompt": "En Futuro compuesto: ¿qué significa хотеть?",
+          "options": [
+            "escuela",
+            "querer",
+            "calle",
+            "ciudad"
+          ],
+          "answer": 1,
+          "explanation": "хотеть significa «querer». Futuro imperfectivo: буду + infinitivo."
+        },
+        {
+          "prompt": "En Futuro compuesto: ¿qué significa говорить?",
+          "options": [
+            "tienda",
+            "metro",
+            "hablar",
+            "trabajo"
+          ],
+          "answer": 2,
+          "explanation": "говорить significa «hablar». Futuro imperfectivo: буду + infinitivo."
+        },
+        {
+          "prompt": "En Futuro compuesto: ¿qué significa да?",
+          "options": [
+            "estación",
+            "agua",
+            "sí",
+            "parque"
+          ],
+          "answer": 2,
+          "explanation": "да significa «sí». Futuro imperfectivo: буду + infinitivo."
+        },
+        {
+          "prompt": "En Futuro compuesto: ¿qué significa нет?",
+          "options": [
+            "pan",
+            "té",
+            "no",
+            "leche"
+          ],
+          "answer": 2,
+          "explanation": "нет significa «no». Futuro imperfectivo: буду + infinitivo."
+        },
+        {
+          "prompt": "En Futuro compuesto: ¿qué significa привет?",
+          "options": [
+            "café",
+            "manzana",
+            "hola informal",
+            "jugo"
+          ],
+          "answer": 2,
+          "explanation": "привет significa «hola informal». Futuro imperfectivo: буду + infinitivo."
+        }
+      ]
+    },
+    {
+      "id": "route:2:18",
+      "title": "Movimiento 2",
+      "exercises": [
+        {
+          "prompt": "En Movimiento 2: ¿qué significa идти?",
+          "options": [
+            "calle",
+            "tienda",
+            "ir a pie",
+            "escuela"
+          ],
+          "answer": 2,
+          "explanation": "идти significa «ir a pie». Ampliación de transporte y verbos de movimiento."
+        },
+        {
+          "prompt": "En Movimiento 2: ¿qué significa ехать?",
+          "options": [
+            "trabajo",
+            "estación",
+            "ir en transporte",
+            "metro"
+          ],
+          "answer": 2,
+          "explanation": "ехать significa «ir en transporte». Ampliación de transporte y verbos de movimiento."
+        },
+        {
+          "prompt": "En Movimiento 2: ¿qué significa да?",
+          "options": [
+            "agua",
+            "parque",
+            "pan",
+            "sí"
+          ],
+          "answer": 3,
+          "explanation": "да significa «sí». Ampliación de transporte y verbos de movimiento."
+        },
+        {
+          "prompt": "En Movimiento 2: ¿qué significa нет?",
+          "options": [
+            "té",
+            "leche",
+            "café",
+            "no"
+          ],
+          "answer": 3,
+          "explanation": "нет significa «no». Ampliación de transporte y verbos de movimiento."
+        },
+        {
+          "prompt": "En Movimiento 2: ¿qué significa привет?",
+          "options": [
+            "manzana",
+            "jugo",
+            "carne",
+            "hola informal"
+          ],
+          "answer": 3,
+          "explanation": "привет significa «hola informal». Ampliación de transporte y verbos de movimiento."
+        }
+      ]
+    },
+    {
+      "id": "route:2:19",
+      "title": "Arte",
+      "exercises": [
+        {
+          "prompt": "En Arte: ¿qué significa да?",
+          "options": [
+            "metro",
+            "trabajo",
+            "estación",
+            "sí"
+          ],
+          "answer": 3,
+          "explanation": "да significa «sí». Arte, música, cine y expresiones de opinión."
+        },
+        {
+          "prompt": "En Arte: ¿qué significa нет?",
+          "options": [
+            "agua",
+            "parque",
+            "pan",
+            "no"
+          ],
+          "answer": 3,
+          "explanation": "нет significa «no». Arte, música, cine y expresiones de opinión."
+        },
+        {
+          "prompt": "En Arte: ¿qué significa привет?",
+          "options": [
+            "hola informal",
+            "té",
+            "leche",
+            "café"
+          ],
+          "answer": 0,
+          "explanation": "привет significa «hola informal». Arte, música, cine y expresiones de opinión."
+        },
+        {
+          "prompt": "En Arte: ¿qué significa здравствуйте?",
+          "options": [
+            "carne",
+            "hola formal",
+            "manzana",
+            "jugo"
+          ],
+          "answer": 1,
+          "explanation": "здравствуйте significa «hola formal». Arte, música, cine y expresiones de opinión."
+        },
+        {
+          "prompt": "En Arte: ¿qué significa пока?",
+          "options": [
+            "azúcar",
+            "chao",
+            "queso",
+            "pescado"
+          ],
+          "answer": 1,
+          "explanation": "пока significa «chao». Arte, música, cine y expresiones de opinión."
+        }
+      ]
+    },
+    {
+      "id": "route:2:20",
+      "title": "Juntos",
+      "exercises": [
+        {
+          "prompt": "En Juntos: ¿qué significa дом?",
+          "options": [
+            "estación",
+            "casa",
+            "metro",
+            "trabajo"
+          ],
+          "answer": 1,
+          "explanation": "дом significa «casa». Actividades compartidas, invitaciones y acuerdos."
+        },
+        {
+          "prompt": "En Juntos: ¿qué significa город?",
+          "options": [
+            "leche",
+            "ciudad",
+            "pan",
+            "parque"
+          ],
+          "answer": 1,
+          "explanation": "город significa «ciudad». Actividades compartidas, invitaciones y acuerdos."
+        },
+        {
+          "prompt": "En Juntos: ¿qué significa человек?",
+          "options": [
+            "jugo",
+            "persona",
+            "café",
+            "té"
+          ],
+          "answer": 1,
+          "explanation": "человек significa «persona». Actividades compartidas, invitaciones y acuerdos."
+        },
+        {
+          "prompt": "En Juntos: ¿qué significa вода?",
+          "options": [
+            "manzana",
+            "pescado",
+            "agua",
+            "carne"
+          ],
+          "answer": 2,
+          "explanation": "вода significa «agua». Actividades compartidas, invitaciones y acuerdos."
+        },
+        {
+          "prompt": "En Juntos: ¿qué significa да?",
+          "options": [
+            "queso",
+            "sal",
+            "sí",
+            "azúcar"
+          ],
+          "answer": 2,
+          "explanation": "да significa «sí». Actividades compartidas, invitaciones y acuerdos."
+        }
+      ]
+    },
+    {
+      "id": "route:2:21",
+      "title": "Números y fechas",
+      "exercises": [
+        {
+          "prompt": "En Números y fechas: ¿qué significa день?",
+          "options": [
+            "trabajo",
+            "estación",
+            "día",
+            "metro"
+          ],
+          "answer": 2,
+          "explanation": "день significa «día». Números grandes, fechas y calendario."
+        },
+        {
+          "prompt": "En Números y fechas: ¿qué significa год?",
+          "options": [
+            "parque",
+            "pan",
+            "año",
+            "agua"
+          ],
+          "answer": 2,
+          "explanation": "год significa «año». Números grandes, fechas y calendario."
+        },
+        {
+          "prompt": "En Números y fechas: ¿qué significa да?",
+          "options": [
+            "leche",
+            "café",
+            "sí",
+            "té"
+          ],
+          "answer": 2,
+          "explanation": "да significa «sí». Números grandes, fechas y calendario."
+        },
+        {
+          "prompt": "En Números y fechas: ¿qué significa нет?",
+          "options": [
+            "jugo",
+            "carne",
+            "no",
+            "manzana"
+          ],
+          "answer": 2,
+          "explanation": "нет significa «no». Números grandes, fechas y calendario."
+        },
+        {
+          "prompt": "En Números y fechas: ¿qué significa привет?",
+          "options": [
+            "queso",
+            "pescado",
+            "azúcar",
+            "hola informal"
+          ],
+          "answer": 3,
+          "explanation": "привет significa «hola informal». Números grandes, fechas y calendario."
+        }
+      ]
+    },
+    {
+      "id": "route:2:22",
+      "title": "Adjetivo 4",
+      "exercises": [
+        {
+          "prompt": "En Adjetivo 4: ¿qué significa хороший?",
+          "options": [
+            "tienda",
+            "metro",
+            "bueno",
+            "trabajo"
+          ],
+          "answer": 2,
+          "explanation": "хороший significa «bueno». Comparativos y descripciones más precisas."
+        },
+        {
+          "prompt": "En Adjetivo 4: ¿qué significa большой?",
+          "options": [
+            "parque",
+            "estación",
+            "agua",
+            "grande"
+          ],
+          "answer": 3,
+          "explanation": "большой significa «grande». Comparativos y descripciones más precisas."
+        },
+        {
+          "prompt": "En Adjetivo 4: ¿qué significa маленький?",
+          "options": [
+            "leche",
+            "pan",
+            "té",
+            "pequeño"
+          ],
+          "answer": 3,
+          "explanation": "маленький significa «pequeño». Comparativos y descripciones más precisas."
+        },
+        {
+          "prompt": "En Adjetivo 4: ¿qué significa новый?",
+          "options": [
+            "jugo",
+            "café",
+            "manzana",
+            "nuevo"
+          ],
+          "answer": 3,
+          "explanation": "новый significa «nuevo». Comparativos y descripciones más precisas."
+        },
+        {
+          "prompt": "En Adjetivo 4: ¿qué significa да?",
+          "options": [
+            "sí",
+            "pescado",
+            "carne",
+            "queso"
+          ],
+          "answer": 0,
+          "explanation": "да significa «sí». Comparativos y descripciones más precisas."
+        }
+      ]
+    },
+    {
+      "id": "route:2:23",
+      "title": "Planes",
+      "exercises": [
+        {
+          "prompt": "En Planes: ¿qué significa хотеть?",
+          "options": [
+            "parque",
+            "estación",
+            "agua",
+            "querer"
+          ],
+          "answer": 3,
+          "explanation": "хотеть significa «querer». Proponer, aceptar y organizar planes."
+        },
+        {
+          "prompt": "En Planes: ¿qué significa завтра?",
+          "options": [
+            "mañana",
+            "leche",
+            "pan",
+            "té"
+          ],
+          "answer": 0,
+          "explanation": "завтра significa «mañana». Proponer, aceptar y organizar planes."
+        },
+        {
+          "prompt": "En Planes: ¿qué significa да?",
+          "options": [
+            "manzana",
+            "sí",
+            "jugo",
+            "café"
+          ],
+          "answer": 1,
+          "explanation": "да significa «sí». Proponer, aceptar y organizar planes."
+        },
+        {
+          "prompt": "En Planes: ¿qué significa нет?",
+          "options": [
+            "queso",
+            "no",
+            "pescado",
+            "carne"
+          ],
+          "answer": 1,
+          "explanation": "нет significa «no». Proponer, aceptar y organizar planes."
+        },
+        {
+          "prompt": "En Planes: ¿qué significa привет?",
+          "options": [
+            "sopa",
+            "hola informal",
+            "sal",
+            "azúcar"
+          ],
+          "answer": 1,
+          "explanation": "привет significa «hola informal». Proponer, aceptar y organizar planes."
+        }
+      ]
+    },
+    {
+      "id": "route:2:24",
+      "title": "Preposiciones 2",
+      "exercises": [
+        {
+          "prompt": "En Preposiciones 2: ¿qué significa привет?",
+          "options": [
+            "té",
+            "hola informal",
+            "leche",
+            "pan"
+          ],
+          "answer": 1,
+          "explanation": "привет significa «hola informal». Preposiciones espaciales ampliadas con casos en frases útiles."
+        },
+        {
+          "prompt": "En Preposiciones 2: ¿qué significa здравствуйте?",
+          "options": [
+            "manzana",
+            "hola formal",
+            "jugo",
+            "café"
+          ],
+          "answer": 1,
+          "explanation": "здравствуйте significa «hola formal». Preposiciones espaciales ampliadas con casos en frases útiles."
+        },
+        {
+          "prompt": "En Preposiciones 2: ¿qué significa спасибо?",
+          "options": [
+            "carne",
+            "queso",
+            "gracias",
+            "pescado"
+          ],
+          "answer": 2,
+          "explanation": "спасибо significa «gracias». Preposiciones espaciales ampliadas con casos en frases útiles."
+        },
+        {
+          "prompt": "En Preposiciones 2: ¿qué significa пожалуйста?",
+          "options": [
+            "azúcar",
+            "sopa",
+            "por favor / de nada",
+            "sal"
+          ],
+          "answer": 2,
+          "explanation": "пожалуйста significa «por favor / de nada». Preposiciones espaciales ampliadas con casos en frases útiles."
+        },
+        {
+          "prompt": "En Preposiciones 2: ¿qué significa пока?",
+          "options": [
+            "desayuno",
+            "cena",
+            "chao",
+            "almuerzo"
+          ],
+          "answer": 2,
+          "explanation": "пока significa «chao». Preposiciones espaciales ampliadas con casos en frases útiles."
+        }
+      ]
+    },
+    {
+      "id": "route:2:25",
+      "title": "Lo mismo",
+      "exercises": [
+        {
+          "prompt": "En Lo mismo: ¿qué significa дом?",
+          "options": [
+            "leche",
+            "café",
+            "casa",
+            "té"
+          ],
+          "answer": 2,
+          "explanation": "дом significa «casa». Semejanza y comparación: такой же, как; одинаковый."
+        },
+        {
+          "prompt": "En Lo mismo: ¿qué significa город?",
+          "options": [
+            "jugo",
+            "carne",
+            "ciudad",
+            "manzana"
+          ],
+          "answer": 2,
+          "explanation": "город significa «ciudad». Semejanza y comparación: такой же, как; одинаковый."
+        },
+        {
+          "prompt": "En Lo mismo: ¿qué significa человек?",
+          "options": [
+            "pescado",
+            "azúcar",
+            "persona",
+            "queso"
+          ],
+          "answer": 2,
+          "explanation": "человек significa «persona». Semejanza y comparación: такой же, как; одинаковый."
+        },
+        {
+          "prompt": "En Lo mismo: ¿qué significa вода?",
+          "options": [
+            "sopa",
+            "sal",
+            "desayuno",
+            "agua"
+          ],
+          "answer": 3,
+          "explanation": "вода significa «agua». Semejanza y comparación: такой же, как; одинаковый."
+        },
+        {
+          "prompt": "En Lo mismo: ¿qué significa да?",
+          "options": [
+            "cena",
+            "almuerzo",
+            "uno",
+            "sí"
+          ],
+          "answer": 3,
+          "explanation": "да significa «sí». Semejanza y comparación: такой же, как; одинаковый."
+        }
+      ]
+    },
+    {
+      "id": "route:2:26",
+      "title": "Vocales móviles",
+      "exercises": [
+        {
+          "prompt": "En Vocales móviles: ¿qué significa дом?",
+          "options": [
+            "café",
+            "té",
+            "jugo",
+            "casa"
+          ],
+          "answer": 3,
+          "explanation": "дом significa «casa». Alternancias en raíces y declinación; reconocimiento antes de producción."
+        },
+        {
+          "prompt": "En Vocales móviles: ¿qué significa город?",
+          "options": [
+            "carne",
+            "manzana",
+            "pescado",
+            "ciudad"
+          ],
+          "answer": 3,
+          "explanation": "город significa «ciudad». Alternancias en raíces y declinación; reconocimiento antes de producción."
+        },
+        {
+          "prompt": "En Vocales móviles: ¿qué significa человек?",
+          "options": [
+            "azúcar",
+            "queso",
+            "sal",
+            "persona"
+          ],
+          "answer": 3,
+          "explanation": "человек significa «persona». Alternancias en raíces y declinación; reconocimiento antes de producción."
+        },
+        {
+          "prompt": "En Vocales móviles: ¿qué significa вода?",
+          "options": [
+            "agua",
+            "desayuno",
+            "sopa",
+            "almuerzo"
+          ],
+          "answer": 0,
+          "explanation": "вода significa «agua». Alternancias en raíces y declinación; reconocimiento antes de producción."
+        },
+        {
+          "prompt": "En Vocales móviles: ¿qué significa да?",
+          "options": [
+            "dos",
+            "sí",
+            "uno",
+            "cena"
+          ],
+          "answer": 1,
+          "explanation": "да significa «sí». Alternancias en raíces y declinación; reconocimiento antes de producción."
+        }
+      ]
+    },
+    {
+      "id": "route:2:27",
+      "title": "Medidas",
+      "exercises": [
+        {
+          "prompt": "En Medidas: ¿qué significa дом?",
+          "options": [
+            "casa",
+            "jugo",
+            "café",
+            "manzana"
+          ],
+          "answer": 0,
+          "explanation": "дом significa «casa». Peso, volumen, distancias y unidades."
+        },
+        {
+          "prompt": "En Medidas: ¿qué significa город?",
+          "options": [
+            "queso",
+            "ciudad",
+            "pescado",
+            "carne"
+          ],
+          "answer": 1,
+          "explanation": "город significa «ciudad». Peso, volumen, distancias y unidades."
+        },
+        {
+          "prompt": "En Medidas: ¿qué significa человек?",
+          "options": [
+            "sopa",
+            "persona",
+            "sal",
+            "azúcar"
+          ],
+          "answer": 1,
+          "explanation": "человек significa «persona». Peso, volumen, distancias y unidades."
+        },
+        {
+          "prompt": "En Medidas: ¿qué significa вода?",
+          "options": [
+            "cena",
+            "agua",
+            "almuerzo",
+            "desayuno"
+          ],
+          "answer": 1,
+          "explanation": "вода significa «agua». Peso, volumen, distancias y unidades."
+        },
+        {
+          "prompt": "En Medidas: ¿qué significa да?",
+          "options": [
+            "uno",
+            "tres",
+            "sí",
+            "dos"
+          ],
+          "answer": 2,
+          "explanation": "да significa «sí». Peso, volumen, distancias y unidades."
+        }
+      ]
+    },
+    {
+      "id": "route:2:28",
+      "title": "Negocio",
+      "exercises": [
+        {
+          "prompt": "En Negocio: ¿qué significa я?",
+          "options": [
+            "carne",
+            "yo",
+            "manzana",
+            "jugo"
+          ],
+          "answer": 1,
+          "explanation": "я significa «yo». Vocabulario básico de trabajo, pagos y servicios."
+        },
+        {
+          "prompt": "En Negocio: ¿qué significa ты?",
+          "options": [
+            "pescado",
+            "azúcar",
+            "tú informal",
+            "queso"
+          ],
+          "answer": 2,
+          "explanation": "ты significa «tú informal». Vocabulario básico de trabajo, pagos y servicios."
+        },
+        {
+          "prompt": "En Negocio: ¿qué significa он?",
+          "options": [
+            "sal",
+            "desayuno",
+            "él",
+            "sopa"
+          ],
+          "answer": 2,
+          "explanation": "он significa «él». Vocabulario básico de trabajo, pagos y servicios."
+        },
+        {
+          "prompt": "En Negocio: ¿qué significa она?",
+          "options": [
+            "almuerzo",
+            "uno",
+            "ella",
+            "cena"
+          ],
+          "answer": 2,
+          "explanation": "она significa «ella». Vocabulario básico de trabajo, pagos y servicios."
+        },
+        {
+          "prompt": "En Negocio: ¿qué significa мы?",
+          "options": [
+            "dos",
+            "cuatro",
+            "nosotros",
+            "tres"
+          ],
+          "answer": 2,
+          "explanation": "мы significa «nosotros». Vocabulario básico de trabajo, pagos y servicios."
+        }
+      ]
+    },
+    {
+      "id": "route:2:29",
+      "title": "Prefijos",
+      "exercises": [
+        {
+          "prompt": "En Prefijos: ¿qué significa дом?",
+          "options": [
+            "manzana",
+            "pescado",
+            "casa",
+            "carne"
+          ],
+          "answer": 2,
+          "explanation": "дом significa «casa». Prefijos frecuentes y cómo modifican el significado verbal."
+        },
+        {
+          "prompt": "En Prefijos: ¿qué significa город?",
+          "options": [
+            "queso",
+            "sal",
+            "ciudad",
+            "azúcar"
+          ],
+          "answer": 2,
+          "explanation": "город significa «ciudad». Prefijos frecuentes y cómo modifican el significado verbal."
+        },
+        {
+          "prompt": "En Prefijos: ¿qué significa человек?",
+          "options": [
+            "desayuno",
+            "sopa",
+            "almuerzo",
+            "persona"
+          ],
+          "answer": 3,
+          "explanation": "человек significa «persona». Prefijos frecuentes y cómo modifican el significado verbal."
+        },
+        {
+          "prompt": "En Prefijos: ¿qué significa вода?",
+          "options": [
+            "uno",
+            "cena",
+            "dos",
+            "agua"
+          ],
+          "answer": 3,
+          "explanation": "вода significa «agua». Prefijos frecuentes y cómo modifican el significado verbal."
+        },
+        {
+          "prompt": "En Prefijos: ¿qué significa да?",
+          "options": [
+            "cuatro",
+            "tres",
+            "cinco",
+            "sí"
+          ],
+          "answer": 3,
+          "explanation": "да significa «sí». Prefijos frecuentes y cómo modifican el significado verbal."
+        }
+      ]
+    },
+    {
+      "id": "route:2:30",
+      "title": "Historia",
+      "exercises": [
+        {
+          "prompt": "En Historia: ¿qué significa да?",
+          "options": [
+            "pescado",
+            "carne",
+            "queso",
+            "sí"
+          ],
+          "answer": 3,
+          "explanation": "да significa «sí». Narrar eventos y relatos sencillos en pasado."
+        },
+        {
+          "prompt": "En Historia: ¿qué significa нет?",
+          "options": [
+            "sal",
+            "azúcar",
+            "sopa",
+            "no"
+          ],
+          "answer": 3,
+          "explanation": "нет significa «no». Narrar eventos y relatos sencillos en pasado."
+        },
+        {
+          "prompt": "En Historia: ¿qué significa привет?",
+          "options": [
+            "hola informal",
+            "almuerzo",
+            "desayuno",
+            "cena"
+          ],
+          "answer": 0,
+          "explanation": "привет significa «hola informal». Narrar eventos y relatos sencillos en pasado."
+        },
+        {
+          "prompt": "En Historia: ¿qué significa здравствуйте?",
+          "options": [
+            "tres",
+            "hola formal",
+            "dos",
+            "uno"
+          ],
+          "answer": 1,
+          "explanation": "здравствуйте significa «hola formal». Narrar eventos y relatos sencillos en pasado."
+        },
+        {
+          "prompt": "En Historia: ¿qué significa пока?",
+          "options": [
+            "seis",
+            "chao",
+            "cinco",
+            "cuatro"
+          ],
+          "answer": 1,
+          "explanation": "пока significa «chao». Narrar eventos y relatos sencillos en pasado."
+        }
+      ]
+    }
+  ]
+}
