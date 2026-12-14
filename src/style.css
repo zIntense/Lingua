@@ -56,4 +56,3 @@ html{scrollbar-color:#46494a #1d1f20;scrollbar-width:thin}::-webkit-scrollbar{wi
   .settings-panel,.mode-panel{max-height:calc(92dvh - max(20px,env(safe-area-inset-top)));}
 }
 
-.brand{display:flex;align-items:center;height:42px}.brand img{display:block;width:38px;height:38px;object-fit:contain;border-radius:11px}.brand span{display:none}@media(max-width:600px){.brand{height:36px}.brand img{width:34px;height:34px}}
